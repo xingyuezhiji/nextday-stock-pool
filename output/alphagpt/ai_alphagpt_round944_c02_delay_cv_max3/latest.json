@@ -4,7 +4,7 @@
   "name": "AlphaGPT round944 candidate #2: delayed crowding with max3 fallback.",
   "description": "Round944 two-year mutation using delayed low crowding and max3 crowding fallback for lower drawdown.",
   "as_of": "2026-12-03",
-  "updated_at": "2026-12-03 20:22:16",
+  "updated_at": "2026-12-04 00:22:14",
   "formula_tokens": [
     "CV_CORR30_LOW",
     "DELAY1",
