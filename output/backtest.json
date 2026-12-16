@@ -1,26 +1,26 @@
 {
  "meta": {
-  "run_time": "2026-12-16 12:42:04",
+  "run_time": "2026-12-17 03:49:54",
   "start": "20241126",
-  "end": "20261215",
-  "days": 499,
+  "end": "20261216",
+  "days": 500,
   "initial_capital": 1000000.0,
   "rules": "T+1开盘买入/T+2开盘卖出/复利/佣金万2.5+印花税万5+滑点千1"
  },
  "metrics": {
   "总收益率%": 273.86,
-  "年化收益率%": 94.64,
+  "年化收益率%": 94.38,
   "最大回撤%": -12.85,
-  "卡玛比率": 7.37,
+  "卡玛比率": 7.35,
   "夏普比率": 1.79,
   "交易次数": 38,
   "胜率%": 60.53,
   "平均单笔收益%": 3.7909998893737793,
   "盈亏比": 5.329999923706055,
   "空仓天数": 117,
-  "跳过买入次数": 1720,
+  "跳过买入次数": 1725,
   "总费用(元)": 84480.0,
-  "同期市场等权基准%": 14.48
+  "同期市场等权基准%": 13.61
  },
  "equity": [
   {
@@ -2017,6 +2017,10 @@
   },
   {
    "d": "2026-12-15",
+   "nav": 3738620.0
+  },
+  {
+   "d": "2026-12-16",
    "nav": 3738620.0
   }
  ],
@@ -4016,69 +4020,13 @@
   {
    "d": "2026-12-15",
    "nav": 1144773.0
+  },
+  {
+   "d": "2026-12-16",
+   "nav": 1136093.0
   }
  ],
  "trades_recent": [
-  {
-   "signal_date": "20261028",
-   "code": "002811.SZ",
-   "name": "郑中设计",
-   "rank": 2,
-   "buy_date": "20261029",
-   "buy_px": 17.450000762939453,
-   "sell_date": "20261030",
-   "sell_px": 15.550000190734863,
-   "ret_pct": -11.15999984741211,
-   "note": "开盘跌停按收盘"
-  },
-  {
-   "signal_date": "20261029",
-   "code": "600408.SH",
-   "name": "安泰集团",
-   "rank": 3,
-   "buy_date": "20261030",
-   "buy_px": null,
-   "sell_date": null,
-   "sell_px": null,
-   "ret_pct": null,
-   "note": "缺口-0.6%未达承接线-2.75%"
-  },
-  {
-   "signal_date": "20261029",
-   "code": "300413.SZ",
-   "name": "芒果超媒",
-   "rank": 4,
-   "buy_date": "20261030",
-   "buy_px": null,
-   "sell_date": null,
-   "sell_px": null,
-   "ret_pct": null,
-   "note": "缺口-1.8%未达承接线-2.75%"
-  },
-  {
-   "signal_date": "20261029",
-   "code": "300182.SZ",
-   "name": "捷成股份",
-   "rank": 5,
-   "buy_date": "20261030",
-   "buy_px": null,
-   "sell_date": null,
-   "sell_px": null,
-   "ret_pct": null,
-   "note": "缺口-2.3%未达承接线-2.75%"
-  },
-  {
-   "signal_date": "20261030",
-   "code": "300413.SZ",
-   "name": "芒果超媒",
-   "rank": 1,
-   "buy_date": "20261102",
-   "buy_px": null,
-   "sell_date": null,
-   "sell_px": null,
-   "ret_pct": null,
-   "note": "缺口0.9%未达承接线-2.75%"
-  },
   {
    "signal_date": "20261030",
    "code": "603992.SH",
@@ -4733,6 +4681,66 @@
    "name": "华智数媒",
    "rank": 2,
    "buy_date": "20261120",
+   "buy_px": null,
+   "sell_date": null,
+   "sell_px": null,
+   "ret_pct": null,
+   "note": "缺口-1.1%未达承接线-2.4%"
+  },
+  {
+   "signal_date": "20261215",
+   "code": "603324.SH",
+   "name": "盛剑科技",
+   "rank": 1,
+   "buy_date": "20261216",
+   "buy_px": null,
+   "sell_date": null,
+   "sell_px": null,
+   "ret_pct": null,
+   "note": "缺口-1.2%未达承接线-2.4%"
+  },
+  {
+   "signal_date": "20261215",
+   "code": "000889.SZ",
+   "name": "中嘉博创",
+   "rank": 2,
+   "buy_date": "20261216",
+   "buy_px": null,
+   "sell_date": null,
+   "sell_px": null,
+   "ret_pct": null,
+   "note": "缺口-1.7%未达承接线-2.4%"
+  },
+  {
+   "signal_date": "20261215",
+   "code": "300703.SZ",
+   "name": "创源股份",
+   "rank": 3,
+   "buy_date": "20261216",
+   "buy_px": null,
+   "sell_date": null,
+   "sell_px": null,
+   "ret_pct": null,
+   "note": "缺口-1.5%未达承接线-2.4%"
+  },
+  {
+   "signal_date": "20261215",
+   "code": "300339.SZ",
+   "name": "润和软件",
+   "rank": 4,
+   "buy_date": "20261216",
+   "buy_px": null,
+   "sell_date": null,
+   "sell_px": null,
+   "ret_pct": null,
+   "note": "缺口-1.2%未达承接线-2.4%"
+  },
+  {
+   "signal_date": "20261215",
+   "code": "300541.SZ",
+   "name": "先进数通",
+   "rank": 5,
+   "buy_date": "20261216",
    "buy_px": null,
    "sell_date": null,
    "sell_px": null,
