@@ -3,8 +3,8 @@
   "label": "AlphaGPT round935 c12 jump delay",
   "name": "AlphaGPT round935 candidate #12: jump with delayed gate.",
   "description": "Round935 AlphaGPT formula preserving only delayed low-crowding jump confirmations.",
-  "as_of": "2026-12-24",
-  "updated_at": "2026-12-25 01:06:26",
+  "as_of": "2026-12-25",
+  "updated_at": "2026-12-26 01:07:40",
   "formula_tokens": [
     "CV_CORR30_LOW",
     "MAX3",
@@ -56,181 +56,181 @@
         "symbol": "002289.SZ",
         "code": "002289.SZ",
         "name": "宇顺电子",
-        "close": 22.7,
-        "change_pct": 0.93,
-        "amount": 2.36,
-        "amount_yi": 2.36,
-        "turnover_rate": 3.74,
+        "close": 20.95,
+        "change_pct": -7.71,
+        "amount": 1.43,
+        "amount_yi": 1.43,
+        "turnover_rate": 2.41,
         "score": 100.0,
         "selected": true
       },
       {
         "rank": 2,
-        "symbol": "920038.BJ",
-        "code": "920038.BJ",
-        "name": "森合高科",
-        "close": 26.22,
-        "change_pct": 0.38,
-        "amount": 0.09,
-        "amount_yi": 0.09,
-        "turnover_rate": 0.61,
-        "score": 99.9779,
+        "symbol": "603580.SH",
+        "code": "603580.SH",
+        "name": "艾艾精工",
+        "close": 41.79,
+        "change_pct": -7.28,
+        "amount": 2.75,
+        "amount_yi": 2.75,
+        "turnover_rate": 4.85,
+        "score": 99.9777,
         "selected": true
       },
       {
         "rank": 3,
-        "symbol": "603580.SH",
-        "code": "603580.SH",
-        "name": "艾艾精工",
-        "close": 45.07,
-        "change_pct": 10.01,
-        "amount": 2.97,
-        "amount_yi": 2.97,
-        "turnover_rate": 5.28,
-        "score": 99.9559,
+        "symbol": "600606.SH",
+        "code": "600606.SH",
+        "name": "绿地控股",
+        "close": 0.82,
+        "change_pct": -6.82,
+        "amount": 3.85,
+        "amount_yi": 3.85,
+        "turnover_rate": 3.26,
+        "score": 99.9555,
         "selected": true
       },
       {
         "rank": 4,
-        "symbol": "601609.SH",
-        "code": "601609.SH",
-        "name": "金田股份",
-        "close": 8.86,
-        "change_pct": 1.49,
-        "amount": 1.96,
-        "amount_yi": 1.96,
-        "turnover_rate": 1.23,
-        "score": 99.9338,
+        "symbol": "002377.SZ",
+        "code": "002377.SZ",
+        "name": "国创高新",
+        "close": 1.82,
+        "change_pct": -7.14,
+        "amount": 0.66,
+        "amount_yi": 0.66,
+        "turnover_rate": 4.04,
+        "score": 99.9332,
         "selected": true
       },
       {
         "rank": 5,
-        "symbol": "001399.SZ",
-        "code": "001399.SZ",
-        "name": "惠科股份",
-        "close": 14.97,
-        "change_pct": -1.12,
-        "amount": 2.06,
-        "amount_yi": 2.06,
-        "turnover_rate": 3.17,
-        "score": 99.9118,
+        "symbol": "688781.SH",
+        "code": "688781.SH",
+        "name": "视涯科技",
+        "close": 33.25,
+        "change_pct": -16.92,
+        "amount": 7.8,
+        "amount_yi": 7.8,
+        "turnover_rate": 55.99,
+        "score": 99.9109,
         "selected": true
       },
       {
         "rank": 6,
-        "symbol": "001280.SZ",
-        "code": "001280.SZ",
-        "name": "中国铀业",
-        "close": 50.46,
-        "change_pct": 0.38,
-        "amount": 1.71,
-        "amount_yi": 1.71,
-        "turnover_rate": 0.56,
-        "score": 99.8897,
+        "symbol": "601588.SH",
+        "code": "601588.SH",
+        "name": "北辰实业",
+        "close": 1.21,
+        "change_pct": -3.97,
+        "amount": 0.46,
+        "amount_yi": 0.46,
+        "turnover_rate": 1.42,
+        "score": 99.8887,
         "selected": true
       },
       {
         "rank": 7,
-        "symbol": "600606.SH",
-        "code": "600606.SH",
-        "name": "绿地控股",
-        "close": 0.88,
-        "change_pct": 7.32,
-        "amount": 5.64,
-        "amount_yi": 5.64,
-        "turnover_rate": 4.74,
-        "score": 99.8677,
+        "symbol": "688186.SH",
+        "code": "688186.SH",
+        "name": "广大特材",
+        "close": 8.19,
+        "change_pct": -6.08,
+        "amount": 0.62,
+        "amount_yi": 0.62,
+        "turnover_rate": 2.65,
+        "score": 99.8664,
         "selected": true
       },
       {
         "rank": 8,
-        "symbol": "600685.SH",
-        "code": "600685.SH",
-        "name": "中船防务",
-        "close": 22.98,
-        "change_pct": -5.67,
-        "amount": 3.76,
-        "amount_yi": 3.76,
-        "turnover_rate": 1.98,
-        "score": 99.8456,
+        "symbol": "600157.SH",
+        "code": "600157.SH",
+        "name": "永泰能源",
+        "close": 1.11,
+        "change_pct": -3.48,
+        "amount": 6.94,
+        "amount_yi": 6.94,
+        "turnover_rate": 2.85,
+        "score": 99.8441,
         "selected": true
       },
       {
         "rank": 9,
-        "symbol": "002015.SZ",
-        "code": "002015.SZ",
-        "name": "协鑫能科",
-        "close": 9.28,
-        "change_pct": 1.75,
-        "amount": 2.8,
-        "amount_yi": 2.8,
-        "turnover_rate": 1.86,
-        "score": 99.8236,
+        "symbol": "300828.SZ",
+        "code": "300828.SZ",
+        "name": "锐新科技",
+        "close": 12.84,
+        "change_pct": -5.93,
+        "amount": 0.46,
+        "amount_yi": 0.46,
+        "turnover_rate": 3.69,
+        "score": 99.8219,
         "selected": true
       },
       {
         "rank": 10,
-        "symbol": "688186.SH",
-        "code": "688186.SH",
-        "name": "广大特材",
-        "close": 8.72,
-        "change_pct": 0.11,
-        "amount": 0.67,
-        "amount_yi": 0.67,
-        "turnover_rate": 2.71,
-        "score": 99.8015,
+        "symbol": "002015.SZ",
+        "code": "002015.SZ",
+        "name": "协鑫能科",
+        "close": 9.04,
+        "change_pct": -2.59,
+        "amount": 2.29,
+        "amount_yi": 2.29,
+        "turnover_rate": 1.54,
+        "score": 99.7996,
         "selected": true
       },
       {
         "rank": 11,
-        "symbol": "601588.SH",
-        "code": "601588.SH",
-        "name": "北辰实业",
-        "close": 1.26,
-        "change_pct": 2.44,
-        "amount": 0.4,
-        "amount_yi": 0.4,
-        "turnover_rate": 1.21,
-        "score": 99.7794,
+        "symbol": "002506.SZ",
+        "code": "002506.SZ",
+        "name": "协鑫集成",
+        "close": 1.33,
+        "change_pct": -8.9,
+        "amount": 4.58,
+        "amount_yi": 4.58,
+        "turnover_rate": 5.71,
+        "score": 99.7773,
         "selected": true
       },
       {
         "rank": 12,
-        "symbol": "300690.SZ",
-        "code": "300690.SZ",
-        "name": "双一科技",
-        "close": 18.78,
-        "change_pct": 1.19,
-        "amount": 0.29,
-        "amount_yi": 0.29,
-        "turnover_rate": 1.39,
-        "score": 99.7574,
+        "symbol": "000402.SZ",
+        "code": "000402.SZ",
+        "name": "金融街",
+        "close": 1.57,
+        "change_pct": -5.42,
+        "amount": 1.28,
+        "amount_yi": 1.28,
+        "turnover_rate": 2.69,
+        "score": 99.7551,
         "selected": true
       },
       {
         "rank": 13,
-        "symbol": "300409.SZ",
-        "code": "300409.SZ",
-        "name": "道氏技术",
-        "close": 12.63,
-        "change_pct": 1.45,
-        "amount": 1.7,
-        "amount_yi": 1.7,
-        "turnover_rate": 1.93,
-        "score": 99.7353,
+        "symbol": "002490.SZ",
+        "code": "002490.SZ",
+        "name": "山东墨龙",
+        "close": 5.03,
+        "change_pct": -8.21,
+        "amount": 1.34,
+        "amount_yi": 1.34,
+        "turnover_rate": 4.81,
+        "score": 99.7328,
         "selected": true
       },
       {
         "rank": 14,
-        "symbol": "600157.SH",
-        "code": "600157.SH",
-        "name": "永泰能源",
-        "close": 1.15,
-        "change_pct": -6.5,
-        "amount": 13.57,
-        "amount_yi": 13.57,
-        "turnover_rate": 5.44,
-        "score": 99.7133,
+        "symbol": "600022.SH",
+        "code": "600022.SH",
+        "name": "山东钢铁",
+        "close": 1.05,
+        "change_pct": -6.25,
+        "amount": 1.89,
+        "amount_yi": 1.89,
+        "turnover_rate": 1.67,
+        "score": 99.7105,
         "selected": true
       },
       {
@@ -238,103 +238,103 @@
         "symbol": "603248.SH",
         "code": "603248.SH",
         "name": "锡华科技",
-        "close": 12.66,
-        "change_pct": -0.86,
-        "amount": 0.65,
-        "amount_yi": 0.65,
-        "turnover_rate": 4.45,
-        "score": 99.6912,
+        "close": 12.21,
+        "change_pct": -3.55,
+        "amount": 0.57,
+        "amount_yi": 0.57,
+        "turnover_rate": 4.02,
+        "score": 99.6883,
         "selected": true
       },
       {
         "rank": 16,
-        "symbol": "000833.SZ",
-        "code": "000833.SZ",
-        "name": "粤桂股份",
-        "close": 14.94,
-        "change_pct": -1.58,
-        "amount": 2.18,
-        "amount_yi": 2.18,
-        "turnover_rate": 3.22,
-        "score": 99.6692,
+        "symbol": "601992.SH",
+        "code": "601992.SH",
+        "name": "金隅集团",
+        "close": 1.08,
+        "change_pct": -2.7,
+        "amount": 0.48,
+        "amount_yi": 0.48,
+        "turnover_rate": 0.53,
+        "score": 99.666,
         "selected": true
       },
       {
         "rank": 17,
-        "symbol": "600604.SH",
-        "code": "600604.SH",
-        "name": "市北高新",
-        "close": 3.83,
-        "change_pct": -2.54,
-        "amount": 0.61,
-        "amount_yi": 0.61,
-        "turnover_rate": 1.12,
-        "score": 99.6471,
+        "symbol": "300690.SZ",
+        "code": "300690.SZ",
+        "name": "双一科技",
+        "close": 18.11,
+        "change_pct": -3.57,
+        "amount": 0.41,
+        "amount_yi": 0.41,
+        "turnover_rate": 1.98,
+        "score": 99.6437,
         "selected": true
       },
       {
         "rank": 18,
-        "symbol": "601992.SH",
-        "code": "601992.SH",
-        "name": "金隅集团",
-        "close": 1.11,
-        "change_pct": -0.89,
-        "amount": 1.03,
-        "amount_yi": 1.03,
-        "turnover_rate": 1.13,
-        "score": 99.6251,
+        "symbol": "601609.SH",
+        "code": "601609.SH",
+        "name": "金田股份",
+        "close": 8.61,
+        "change_pct": -2.82,
+        "amount": 1.68,
+        "amount_yi": 1.68,
+        "turnover_rate": 1.08,
+        "score": 99.6215,
         "selected": true
       },
       {
         "rank": 19,
-        "symbol": "688790.SH",
-        "code": "688790.SH",
-        "name": "昂瑞微",
-        "close": 58.44,
-        "change_pct": 3.34,
-        "amount": 1.09,
-        "amount_yi": 1.09,
-        "turnover_rate": 2.58,
-        "score": 99.603,
+        "symbol": "603048.SH",
+        "code": "603048.SH",
+        "name": "浙江黎明",
+        "close": 17.69,
+        "change_pct": -3.96,
+        "amount": 0.55,
+        "amount_yi": 0.55,
+        "turnover_rate": 2.1,
+        "score": 99.5992,
         "selected": true
       },
       {
         "rank": 20,
-        "symbol": "000402.SZ",
-        "code": "000402.SZ",
-        "name": "金融街",
-        "close": 1.66,
-        "change_pct": 1.22,
-        "amount": 1.2,
-        "amount_yi": 1.2,
-        "turnover_rate": 2.44,
-        "score": 99.5809,
+        "symbol": "600307.SH",
+        "code": "600307.SH",
+        "name": "酒钢宏兴",
+        "close": 1.09,
+        "change_pct": -6.84,
+        "amount": 0.63,
+        "amount_yi": 0.63,
+        "turnover_rate": 0.9,
+        "score": 99.5769,
         "selected": true
       },
       {
         "rank": 21,
-        "symbol": "002506.SZ",
-        "code": "002506.SZ",
-        "name": "协鑫集成",
-        "close": 1.46,
-        "change_pct": 0.0,
-        "amount": 2.95,
-        "amount_yi": 2.95,
-        "turnover_rate": 3.44,
-        "score": 99.5589,
+        "symbol": "688790.SH",
+        "code": "688790.SH",
+        "name": "昂瑞微",
+        "close": 56.39,
+        "change_pct": -3.51,
+        "amount": 0.82,
+        "amount_yi": 0.82,
+        "turnover_rate": 1.98,
+        "score": 99.5547,
         "selected": true
       },
       {
         "rank": 22,
-        "symbol": "605319.SH",
-        "code": "605319.SH",
-        "name": "无锡振华",
-        "close": 17.85,
-        "change_pct": 0.06,
-        "amount": 0.16,
-        "amount_yi": 0.16,
-        "turnover_rate": 0.25,
-        "score": 99.5368,
+        "symbol": "300553.SZ",
+        "code": "300553.SZ",
+        "name": "集智股份",
+        "close": 27.94,
+        "change_pct": -7.64,
+        "amount": 2.22,
+        "amount_yi": 2.22,
+        "turnover_rate": 9.05,
+        "score": 99.5324,
         "selected": true
       },
       {
@@ -342,103 +342,103 @@
         "symbol": "300164.SZ",
         "code": "300164.SZ",
         "name": "通源石油",
-        "close": 5.82,
-        "change_pct": -7.32,
-        "amount": 4.58,
-        "amount_yi": 4.58,
-        "turnover_rate": 13.31,
-        "score": 99.5148,
+        "close": 5.55,
+        "change_pct": -4.64,
+        "amount": 2.34,
+        "amount_yi": 2.34,
+        "turnover_rate": 7.13,
+        "score": 99.5101,
         "selected": true
       },
       {
         "rank": 24,
-        "symbol": "300254.SZ",
-        "code": "300254.SZ",
-        "name": "仟源医药",
-        "close": 6.75,
-        "change_pct": 0.75,
-        "amount": 0.39,
-        "amount_yi": 0.39,
-        "turnover_rate": 2.5,
-        "score": 99.4927,
+        "symbol": "001399.SZ",
+        "code": "001399.SZ",
+        "name": "惠科股份",
+        "close": 14.28,
+        "change_pct": -4.61,
+        "amount": 1.79,
+        "amount_yi": 1.79,
+        "turnover_rate": 2.86,
+        "score": 99.4879,
         "selected": true
       },
       {
         "rank": 25,
-        "symbol": "603607.SH",
-        "code": "603607.SH",
-        "name": "京华激光",
-        "close": 15.45,
-        "change_pct": -0.45,
-        "amount": 0.34,
-        "amount_yi": 0.34,
-        "turnover_rate": 1.23,
-        "score": 99.4707,
+        "symbol": "603517.SH",
+        "code": "603517.SH",
+        "name": "绝味食品",
+        "close": 8.66,
+        "change_pct": -4.84,
+        "amount": 1.39,
+        "amount_yi": 1.39,
+        "turnover_rate": 2.62,
+        "score": 99.4656,
         "selected": true
       },
       {
         "rank": 26,
-        "symbol": "001365.SZ",
-        "code": "001365.SZ",
-        "name": "天海电子",
-        "close": 26.84,
-        "change_pct": 2.17,
-        "amount": 0.79,
-        "amount_yi": 0.79,
-        "turnover_rate": 4.66,
-        "score": 99.4486,
+        "symbol": "605319.SH",
+        "code": "605319.SH",
+        "name": "无锡振华",
+        "close": 17.48,
+        "change_pct": -2.07,
+        "amount": 0.24,
+        "amount_yi": 0.24,
+        "turnover_rate": 0.4,
+        "score": 99.4433,
         "selected": true
       },
       {
         "rank": 27,
-        "symbol": "000069.SZ",
-        "code": "000069.SZ",
-        "name": "华侨城Ａ",
-        "close": 1.21,
-        "change_pct": 0.0,
-        "amount": 2.26,
-        "amount_yi": 2.26,
-        "turnover_rate": 2.76,
-        "score": 99.4266,
+        "symbol": "000718.SZ",
+        "code": "000718.SZ",
+        "name": "苏宁环球",
+        "close": 1.48,
+        "change_pct": -2.63,
+        "amount": 0.46,
+        "amount_yi": 0.46,
+        "turnover_rate": 1.35,
+        "score": 99.4211,
         "selected": true
       },
       {
         "rank": 28,
-        "symbol": "002733.SZ",
-        "code": "002733.SZ",
-        "name": "雄韬股份",
-        "close": 13.91,
-        "change_pct": -0.22,
-        "amount": 0.68,
-        "amount_yi": 0.68,
-        "turnover_rate": 1.32,
-        "score": 99.4045,
+        "symbol": "000803.SZ",
+        "code": "000803.SZ",
+        "name": "山高环能",
+        "close": 4.79,
+        "change_pct": -2.64,
+        "amount": 0.5,
+        "amount_yi": 0.5,
+        "turnover_rate": 2.19,
+        "score": 99.3988,
         "selected": true
       },
       {
         "rank": 29,
-        "symbol": "003022.SZ",
-        "code": "003022.SZ",
-        "name": "联泓新科",
-        "close": 14.75,
-        "change_pct": 0.48,
-        "amount": 0.52,
-        "amount_yi": 0.52,
-        "turnover_rate": 0.27,
-        "score": 99.3824,
+        "symbol": "001365.SZ",
+        "code": "001365.SZ",
+        "name": "天海电子",
+        "close": 25.63,
+        "change_pct": -4.51,
+        "amount": 0.73,
+        "amount_yi": 0.73,
+        "turnover_rate": 4.44,
+        "score": 99.3765,
         "selected": true
       },
       {
         "rank": 30,
-        "symbol": "603032.SH",
-        "code": "603032.SH",
-        "name": "德新科技",
-        "close": 14.21,
-        "change_pct": 0.35,
-        "amount": 0.33,
-        "amount_yi": 0.33,
-        "turnover_rate": 1.01,
-        "score": 99.3604,
+        "symbol": "000069.SZ",
+        "code": "000069.SZ",
+        "name": "华侨城Ａ",
+        "close": 1.14,
+        "change_pct": -5.79,
+        "amount": 1.5,
+        "amount_yi": 1.5,
+        "turnover_rate": 1.87,
+        "score": 99.3543,
         "selected": true
       }
     ],
@@ -449,181 +449,181 @@
         "symbol": "002289.SZ",
         "code": "002289.SZ",
         "name": "宇顺电子",
-        "close": 22.7,
-        "change_pct": 0.93,
-        "amount": 2.36,
-        "amount_yi": 2.36,
-        "turnover_rate": 3.74,
+        "close": 20.95,
+        "change_pct": -7.71,
+        "amount": 1.43,
+        "amount_yi": 1.43,
+        "turnover_rate": 2.41,
         "score": 100.0,
         "selected": true
       },
       {
         "rank": 2,
-        "symbol": "920038.BJ",
-        "code": "920038.BJ",
-        "name": "森合高科",
-        "close": 26.22,
-        "change_pct": 0.38,
-        "amount": 0.09,
-        "amount_yi": 0.09,
-        "turnover_rate": 0.61,
-        "score": 99.9779,
+        "symbol": "603580.SH",
+        "code": "603580.SH",
+        "name": "艾艾精工",
+        "close": 41.79,
+        "change_pct": -7.28,
+        "amount": 2.75,
+        "amount_yi": 2.75,
+        "turnover_rate": 4.85,
+        "score": 99.9777,
         "selected": true
       },
       {
         "rank": 3,
-        "symbol": "603580.SH",
-        "code": "603580.SH",
-        "name": "艾艾精工",
-        "close": 45.07,
-        "change_pct": 10.01,
-        "amount": 2.97,
-        "amount_yi": 2.97,
-        "turnover_rate": 5.28,
-        "score": 99.9559,
+        "symbol": "600606.SH",
+        "code": "600606.SH",
+        "name": "绿地控股",
+        "close": 0.82,
+        "change_pct": -6.82,
+        "amount": 3.85,
+        "amount_yi": 3.85,
+        "turnover_rate": 3.26,
+        "score": 99.9555,
         "selected": true
       },
       {
         "rank": 4,
-        "symbol": "601609.SH",
-        "code": "601609.SH",
-        "name": "金田股份",
-        "close": 8.86,
-        "change_pct": 1.49,
-        "amount": 1.96,
-        "amount_yi": 1.96,
-        "turnover_rate": 1.23,
-        "score": 99.9338,
+        "symbol": "002377.SZ",
+        "code": "002377.SZ",
+        "name": "国创高新",
+        "close": 1.82,
+        "change_pct": -7.14,
+        "amount": 0.66,
+        "amount_yi": 0.66,
+        "turnover_rate": 4.04,
+        "score": 99.9332,
         "selected": true
       },
       {
         "rank": 5,
-        "symbol": "001399.SZ",
-        "code": "001399.SZ",
-        "name": "惠科股份",
-        "close": 14.97,
-        "change_pct": -1.12,
-        "amount": 2.06,
-        "amount_yi": 2.06,
-        "turnover_rate": 3.17,
-        "score": 99.9118,
+        "symbol": "688781.SH",
+        "code": "688781.SH",
+        "name": "视涯科技",
+        "close": 33.25,
+        "change_pct": -16.92,
+        "amount": 7.8,
+        "amount_yi": 7.8,
+        "turnover_rate": 55.99,
+        "score": 99.9109,
         "selected": true
       },
       {
         "rank": 6,
-        "symbol": "001280.SZ",
-        "code": "001280.SZ",
-        "name": "中国铀业",
-        "close": 50.46,
-        "change_pct": 0.38,
-        "amount": 1.71,
-        "amount_yi": 1.71,
-        "turnover_rate": 0.56,
-        "score": 99.8897,
+        "symbol": "601588.SH",
+        "code": "601588.SH",
+        "name": "北辰实业",
+        "close": 1.21,
+        "change_pct": -3.97,
+        "amount": 0.46,
+        "amount_yi": 0.46,
+        "turnover_rate": 1.42,
+        "score": 99.8887,
         "selected": true
       },
       {
         "rank": 7,
-        "symbol": "600606.SH",
-        "code": "600606.SH",
-        "name": "绿地控股",
-        "close": 0.88,
-        "change_pct": 7.32,
-        "amount": 5.64,
-        "amount_yi": 5.64,
-        "turnover_rate": 4.74,
-        "score": 99.8677,
+        "symbol": "688186.SH",
+        "code": "688186.SH",
+        "name": "广大特材",
+        "close": 8.19,
+        "change_pct": -6.08,
+        "amount": 0.62,
+        "amount_yi": 0.62,
+        "turnover_rate": 2.65,
+        "score": 99.8664,
         "selected": true
       },
       {
         "rank": 8,
-        "symbol": "600685.SH",
-        "code": "600685.SH",
-        "name": "中船防务",
-        "close": 22.98,
-        "change_pct": -5.67,
-        "amount": 3.76,
-        "amount_yi": 3.76,
-        "turnover_rate": 1.98,
-        "score": 99.8456,
+        "symbol": "600157.SH",
+        "code": "600157.SH",
+        "name": "永泰能源",
+        "close": 1.11,
+        "change_pct": -3.48,
+        "amount": 6.94,
+        "amount_yi": 6.94,
+        "turnover_rate": 2.85,
+        "score": 99.8441,
         "selected": true
       },
       {
         "rank": 9,
-        "symbol": "002015.SZ",
-        "code": "002015.SZ",
-        "name": "协鑫能科",
-        "close": 9.28,
-        "change_pct": 1.75,
-        "amount": 2.8,
-        "amount_yi": 2.8,
-        "turnover_rate": 1.86,
-        "score": 99.8236,
+        "symbol": "300828.SZ",
+        "code": "300828.SZ",
+        "name": "锐新科技",
+        "close": 12.84,
+        "change_pct": -5.93,
+        "amount": 0.46,
+        "amount_yi": 0.46,
+        "turnover_rate": 3.69,
+        "score": 99.8219,
         "selected": true
       },
       {
         "rank": 10,
-        "symbol": "688186.SH",
-        "code": "688186.SH",
-        "name": "广大特材",
-        "close": 8.72,
-        "change_pct": 0.11,
-        "amount": 0.67,
-        "amount_yi": 0.67,
-        "turnover_rate": 2.71,
-        "score": 99.8015,
+        "symbol": "002015.SZ",
+        "code": "002015.SZ",
+        "name": "协鑫能科",
+        "close": 9.04,
+        "change_pct": -2.59,
+        "amount": 2.29,
+        "amount_yi": 2.29,
+        "turnover_rate": 1.54,
+        "score": 99.7996,
         "selected": true
       },
       {
         "rank": 11,
-        "symbol": "601588.SH",
-        "code": "601588.SH",
-        "name": "北辰实业",
-        "close": 1.26,
-        "change_pct": 2.44,
-        "amount": 0.4,
-        "amount_yi": 0.4,
-        "turnover_rate": 1.21,
-        "score": 99.7794,
+        "symbol": "002506.SZ",
+        "code": "002506.SZ",
+        "name": "协鑫集成",
+        "close": 1.33,
+        "change_pct": -8.9,
+        "amount": 4.58,
+        "amount_yi": 4.58,
+        "turnover_rate": 5.71,
+        "score": 99.7773,
         "selected": true
       },
       {
         "rank": 12,
-        "symbol": "300690.SZ",
-        "code": "300690.SZ",
-        "name": "双一科技",
-        "close": 18.78,
-        "change_pct": 1.19,
-        "amount": 0.29,
-        "amount_yi": 0.29,
-        "turnover_rate": 1.39,
-        "score": 99.7574,
+        "symbol": "000402.SZ",
+        "code": "000402.SZ",
+        "name": "金融街",
+        "close": 1.57,
+        "change_pct": -5.42,
+        "amount": 1.28,
+        "amount_yi": 1.28,
+        "turnover_rate": 2.69,
+        "score": 99.7551,
         "selected": true
       },
       {
         "rank": 13,
-        "symbol": "300409.SZ",
-        "code": "300409.SZ",
-        "name": "道氏技术",
-        "close": 12.63,
-        "change_pct": 1.45,
-        "amount": 1.7,
-        "amount_yi": 1.7,
-        "turnover_rate": 1.93,
-        "score": 99.7353,
+        "symbol": "002490.SZ",
+        "code": "002490.SZ",
+        "name": "山东墨龙",
+        "close": 5.03,
+        "change_pct": -8.21,
+        "amount": 1.34,
+        "amount_yi": 1.34,
+        "turnover_rate": 4.81,
+        "score": 99.7328,
         "selected": true
       },
       {
         "rank": 14,
-        "symbol": "600157.SH",
-        "code": "600157.SH",
-        "name": "永泰能源",
-        "close": 1.15,
-        "change_pct": -6.5,
-        "amount": 13.57,
-        "amount_yi": 13.57,
-        "turnover_rate": 5.44,
-        "score": 99.7133,
+        "symbol": "600022.SH",
+        "code": "600022.SH",
+        "name": "山东钢铁",
+        "close": 1.05,
+        "change_pct": -6.25,
+        "amount": 1.89,
+        "amount_yi": 1.89,
+        "turnover_rate": 1.67,
+        "score": 99.7105,
         "selected": true
       },
       {
@@ -631,103 +631,103 @@
         "symbol": "603248.SH",
         "code": "603248.SH",
         "name": "锡华科技",
-        "close": 12.66,
-        "change_pct": -0.86,
-        "amount": 0.65,
-        "amount_yi": 0.65,
-        "turnover_rate": 4.45,
-        "score": 99.6912,
+        "close": 12.21,
+        "change_pct": -3.55,
+        "amount": 0.57,
+        "amount_yi": 0.57,
+        "turnover_rate": 4.02,
+        "score": 99.6883,
         "selected": true
       },
       {
         "rank": 16,
-        "symbol": "000833.SZ",
-        "code": "000833.SZ",
-        "name": "粤桂股份",
-        "close": 14.94,
-        "change_pct": -1.58,
-        "amount": 2.18,
-        "amount_yi": 2.18,
-        "turnover_rate": 3.22,
-        "score": 99.6692,
+        "symbol": "601992.SH",
+        "code": "601992.SH",
+        "name": "金隅集团",
+        "close": 1.08,
+        "change_pct": -2.7,
+        "amount": 0.48,
+        "amount_yi": 0.48,
+        "turnover_rate": 0.53,
+        "score": 99.666,
         "selected": true
       },
       {
         "rank": 17,
-        "symbol": "600604.SH",
-        "code": "600604.SH",
-        "name": "市北高新",
-        "close": 3.83,
-        "change_pct": -2.54,
-        "amount": 0.61,
-        "amount_yi": 0.61,
-        "turnover_rate": 1.12,
-        "score": 99.6471,
+        "symbol": "300690.SZ",
+        "code": "300690.SZ",
+        "name": "双一科技",
+        "close": 18.11,
+        "change_pct": -3.57,
+        "amount": 0.41,
+        "amount_yi": 0.41,
+        "turnover_rate": 1.98,
+        "score": 99.6437,
         "selected": true
       },
       {
         "rank": 18,
-        "symbol": "601992.SH",
-        "code": "601992.SH",
-        "name": "金隅集团",
-        "close": 1.11,
-        "change_pct": -0.89,
-        "amount": 1.03,
-        "amount_yi": 1.03,
-        "turnover_rate": 1.13,
-        "score": 99.6251,
+        "symbol": "601609.SH",
+        "code": "601609.SH",
+        "name": "金田股份",
+        "close": 8.61,
+        "change_pct": -2.82,
+        "amount": 1.68,
+        "amount_yi": 1.68,
+        "turnover_rate": 1.08,
+        "score": 99.6215,
         "selected": true
       },
       {
         "rank": 19,
-        "symbol": "688790.SH",
-        "code": "688790.SH",
-        "name": "昂瑞微",
-        "close": 58.44,
-        "change_pct": 3.34,
-        "amount": 1.09,
-        "amount_yi": 1.09,
-        "turnover_rate": 2.58,
-        "score": 99.603,
+        "symbol": "603048.SH",
+        "code": "603048.SH",
+        "name": "浙江黎明",
+        "close": 17.69,
+        "change_pct": -3.96,
+        "amount": 0.55,
+        "amount_yi": 0.55,
+        "turnover_rate": 2.1,
+        "score": 99.5992,
         "selected": true
       },
       {
         "rank": 20,
-        "symbol": "000402.SZ",
-        "code": "000402.SZ",
-        "name": "金融街",
-        "close": 1.66,
-        "change_pct": 1.22,
-        "amount": 1.2,
-        "amount_yi": 1.2,
-        "turnover_rate": 2.44,
-        "score": 99.5809,
+        "symbol": "600307.SH",
+        "code": "600307.SH",
+        "name": "酒钢宏兴",
+        "close": 1.09,
+        "change_pct": -6.84,
+        "amount": 0.63,
+        "amount_yi": 0.63,
+        "turnover_rate": 0.9,
+        "score": 99.5769,
         "selected": true
       },
       {
         "rank": 21,
-        "symbol": "002506.SZ",
-        "code": "002506.SZ",
-        "name": "协鑫集成",
-        "close": 1.46,
-        "change_pct": 0.0,
-        "amount": 2.95,
-        "amount_yi": 2.95,
-        "turnover_rate": 3.44,
-        "score": 99.5589,
+        "symbol": "688790.SH",
+        "code": "688790.SH",
+        "name": "昂瑞微",
+        "close": 56.39,
+        "change_pct": -3.51,
+        "amount": 0.82,
+        "amount_yi": 0.82,
+        "turnover_rate": 1.98,
+        "score": 99.5547,
         "selected": true
       },
       {
         "rank": 22,
-        "symbol": "605319.SH",
-        "code": "605319.SH",
-        "name": "无锡振华",
-        "close": 17.85,
-        "change_pct": 0.06,
-        "amount": 0.16,
-        "amount_yi": 0.16,
-        "turnover_rate": 0.25,
-        "score": 99.5368,
+        "symbol": "300553.SZ",
+        "code": "300553.SZ",
+        "name": "集智股份",
+        "close": 27.94,
+        "change_pct": -7.64,
+        "amount": 2.22,
+        "amount_yi": 2.22,
+        "turnover_rate": 9.05,
+        "score": 99.5324,
         "selected": true
       },
       {
@@ -735,298 +735,298 @@
         "symbol": "300164.SZ",
         "code": "300164.SZ",
         "name": "通源石油",
-        "close": 5.82,
-        "change_pct": -7.32,
-        "amount": 4.58,
-        "amount_yi": 4.58,
-        "turnover_rate": 13.31,
-        "score": 99.5148,
+        "close": 5.55,
+        "change_pct": -4.64,
+        "amount": 2.34,
+        "amount_yi": 2.34,
+        "turnover_rate": 7.13,
+        "score": 99.5101,
         "selected": true
       },
       {
         "rank": 24,
-        "symbol": "300254.SZ",
-        "code": "300254.SZ",
-        "name": "仟源医药",
-        "close": 6.75,
-        "change_pct": 0.75,
-        "amount": 0.39,
-        "amount_yi": 0.39,
-        "turnover_rate": 2.5,
-        "score": 99.4927,
+        "symbol": "001399.SZ",
+        "code": "001399.SZ",
+        "name": "惠科股份",
+        "close": 14.28,
+        "change_pct": -4.61,
+        "amount": 1.79,
+        "amount_yi": 1.79,
+        "turnover_rate": 2.86,
+        "score": 99.4879,
         "selected": true
       },
       {
         "rank": 25,
-        "symbol": "603607.SH",
-        "code": "603607.SH",
-        "name": "京华激光",
-        "close": 15.45,
-        "change_pct": -0.45,
-        "amount": 0.34,
-        "amount_yi": 0.34,
-        "turnover_rate": 1.23,
-        "score": 99.4707,
+        "symbol": "603517.SH",
+        "code": "603517.SH",
+        "name": "绝味食品",
+        "close": 8.66,
+        "change_pct": -4.84,
+        "amount": 1.39,
+        "amount_yi": 1.39,
+        "turnover_rate": 2.62,
+        "score": 99.4656,
         "selected": true
       },
       {
         "rank": 26,
-        "symbol": "001365.SZ",
-        "code": "001365.SZ",
-        "name": "天海电子",
-        "close": 26.84,
-        "change_pct": 2.17,
-        "amount": 0.79,
-        "amount_yi": 0.79,
-        "turnover_rate": 4.66,
-        "score": 99.4486,
+        "symbol": "605319.SH",
+        "code": "605319.SH",
+        "name": "无锡振华",
+        "close": 17.48,
+        "change_pct": -2.07,
+        "amount": 0.24,
+        "amount_yi": 0.24,
+        "turnover_rate": 0.4,
+        "score": 99.4433,
         "selected": true
       },
       {
         "rank": 27,
-        "symbol": "000069.SZ",
-        "code": "000069.SZ",
-        "name": "华侨城Ａ",
-        "close": 1.21,
-        "change_pct": 0.0,
-        "amount": 2.26,
-        "amount_yi": 2.26,
-        "turnover_rate": 2.76,
-        "score": 99.4266,
+        "symbol": "000718.SZ",
+        "code": "000718.SZ",
+        "name": "苏宁环球",
+        "close": 1.48,
+        "change_pct": -2.63,
+        "amount": 0.46,
+        "amount_yi": 0.46,
+        "turnover_rate": 1.35,
+        "score": 99.4211,
         "selected": true
       },
       {
         "rank": 28,
-        "symbol": "002733.SZ",
-        "code": "002733.SZ",
-        "name": "雄韬股份",
-        "close": 13.91,
-        "change_pct": -0.22,
-        "amount": 0.68,
-        "amount_yi": 0.68,
-        "turnover_rate": 1.32,
-        "score": 99.4045,
+        "symbol": "000803.SZ",
+        "code": "000803.SZ",
+        "name": "山高环能",
+        "close": 4.79,
+        "change_pct": -2.64,
+        "amount": 0.5,
+        "amount_yi": 0.5,
+        "turnover_rate": 2.19,
+        "score": 99.3988,
         "selected": true
       },
       {
         "rank": 29,
-        "symbol": "003022.SZ",
-        "code": "003022.SZ",
-        "name": "联泓新科",
-        "close": 14.75,
-        "change_pct": 0.48,
-        "amount": 0.52,
-        "amount_yi": 0.52,
-        "turnover_rate": 0.27,
-        "score": 99.3824,
+        "symbol": "001365.SZ",
+        "code": "001365.SZ",
+        "name": "天海电子",
+        "close": 25.63,
+        "change_pct": -4.51,
+        "amount": 0.73,
+        "amount_yi": 0.73,
+        "turnover_rate": 4.44,
+        "score": 99.3765,
         "selected": true
       },
       {
         "rank": 30,
-        "symbol": "603032.SH",
-        "code": "603032.SH",
-        "name": "德新科技",
-        "close": 14.21,
-        "change_pct": 0.35,
-        "amount": 0.33,
-        "amount_yi": 0.33,
-        "turnover_rate": 1.01,
-        "score": 99.3604,
+        "symbol": "000069.SZ",
+        "code": "000069.SZ",
+        "name": "华侨城Ａ",
+        "close": 1.14,
+        "change_pct": -5.79,
+        "amount": 1.5,
+        "amount_yi": 1.5,
+        "turnover_rate": 1.87,
+        "score": 99.3543,
         "selected": true
       },
       {
         "rank": 31,
-        "symbol": "600531.SH",
-        "code": "600531.SH",
-        "name": "豫光金铅",
-        "close": 8.93,
-        "change_pct": 0.9,
-        "amount": 1.05,
-        "amount_yi": 1.05,
-        "turnover_rate": 0.98,
-        "score": 99.3383,
+        "symbol": "601005.SH",
+        "code": "601005.SH",
+        "name": "重庆钢铁",
+        "close": 0.97,
+        "change_pct": -9.35,
+        "amount": 4.12,
+        "amount_yi": 4.12,
+        "turnover_rate": 5.0,
+        "score": 99.332,
         "selected": false
       },
       {
         "rank": 32,
-        "symbol": "600586.SH",
-        "code": "600586.SH",
-        "name": "金晶科技",
-        "close": 2.7,
-        "change_pct": -1.1,
-        "amount": 0.57,
-        "amount_yi": 0.57,
-        "turnover_rate": 1.48,
-        "score": 99.3163,
+        "symbol": "300700.SZ",
+        "code": "300700.SZ",
+        "name": "岱勒新材",
+        "close": 14.0,
+        "change_pct": -7.35,
+        "amount": 0.82,
+        "amount_yi": 0.82,
+        "turnover_rate": 1.61,
+        "score": 99.3097,
         "selected": false
       },
       {
         "rank": 33,
-        "symbol": "002490.SZ",
-        "code": "002490.SZ",
-        "name": "山东墨龙",
-        "close": 5.48,
-        "change_pct": -7.74,
-        "amount": 2.85,
-        "amount_yi": 2.85,
-        "turnover_rate": 9.71,
-        "score": 99.2942,
+        "symbol": "301335.SZ",
+        "code": "301335.SZ",
+        "name": "天元宠物",
+        "close": 19.23,
+        "change_pct": -4.14,
+        "amount": 0.54,
+        "amount_yi": 0.54,
+        "turnover_rate": 3.11,
+        "score": 99.2875,
         "selected": false
       },
       {
         "rank": 34,
-        "symbol": "000001.SZ",
-        "code": "000001.SZ",
-        "name": "平安银行",
-        "close": 12.06,
-        "change_pct": -0.33,
-        "amount": 10.11,
-        "amount_yi": 10.11,
-        "turnover_rate": 0.43,
-        "score": 99.2722,
+        "symbol": "603665.SH",
+        "code": "603665.SH",
+        "name": "康隆达",
+        "close": 18.13,
+        "change_pct": -7.5,
+        "amount": 0.72,
+        "amount_yi": 0.72,
+        "turnover_rate": 2.42,
+        "score": 99.2652,
         "selected": false
       },
       {
         "rank": 35,
-        "symbol": "000002.SZ",
-        "code": "000002.SZ",
-        "name": "万科Ａ",
-        "close": 2.72,
-        "change_pct": -2.86,
-        "amount": 6.76,
-        "amount_yi": 6.76,
-        "turnover_rate": 2.52,
-        "score": 99.2501,
+        "symbol": "600638.SH",
+        "code": "600638.SH",
+        "name": "新黄浦",
+        "close": 3.87,
+        "change_pct": 0.78,
+        "amount": 0.56,
+        "amount_yi": 0.56,
+        "turnover_rate": 2.19,
+        "score": 99.2429,
         "selected": false
       },
       {
         "rank": 36,
-        "symbol": "000006.SZ",
-        "code": "000006.SZ",
-        "name": "深振业Ａ",
-        "close": 4.92,
-        "change_pct": 0.0,
-        "amount": 0.6,
-        "amount_yi": 0.6,
-        "turnover_rate": 0.91,
-        "score": 99.2281,
+        "symbol": "600586.SH",
+        "code": "600586.SH",
+        "name": "金晶科技",
+        "close": 2.58,
+        "change_pct": -4.44,
+        "amount": 0.49,
+        "amount_yi": 0.49,
+        "turnover_rate": 1.32,
+        "score": 99.2207,
         "selected": false
       },
       {
         "rank": 37,
-        "symbol": "000007.SZ",
-        "code": "000007.SZ",
-        "name": "全新好",
-        "close": 8.35,
-        "change_pct": 1.46,
-        "amount": 0.22,
-        "amount_yi": 0.22,
-        "turnover_rate": 0.75,
-        "score": 99.206,
+        "symbol": "600512.SH",
+        "code": "600512.SH",
+        "name": "腾达建设",
+        "close": 1.47,
+        "change_pct": -3.92,
+        "amount": 0.43,
+        "amount_yi": 0.43,
+        "turnover_rate": 1.82,
+        "score": 99.1984,
         "selected": false
       },
       {
         "rank": 38,
-        "symbol": "000008.SZ",
-        "code": "000008.SZ",
-        "name": "神州高铁",
-        "close": 2.03,
-        "change_pct": -0.49,
-        "amount": 0.19,
-        "amount_yi": 0.19,
-        "turnover_rate": 0.35,
-        "score": 99.1839,
+        "symbol": "300192.SZ",
+        "code": "300192.SZ",
+        "name": "科德教育",
+        "close": 13.89,
+        "change_pct": -4.6,
+        "amount": 3.38,
+        "amount_yi": 3.38,
+        "turnover_rate": 5.37,
+        "score": 99.1761,
         "selected": false
       },
       {
         "rank": 39,
-        "symbol": "000009.SZ",
-        "code": "000009.SZ",
-        "name": "中国宝安",
-        "close": 6.14,
-        "change_pct": 0.33,
-        "amount": 0.55,
-        "amount_yi": 0.55,
-        "turnover_rate": 0.35,
-        "score": 99.1619,
+        "symbol": "000001.SZ",
+        "code": "000001.SZ",
+        "name": "平安银行",
+        "close": 12.06,
+        "change_pct": 0.0,
+        "amount": 9.68,
+        "amount_yi": 9.68,
+        "turnover_rate": 0.41,
+        "score": 99.1539,
         "selected": false
       },
       {
         "rank": 40,
-        "symbol": "000011.SZ",
-        "code": "000011.SZ",
-        "name": "深物业A",
-        "close": 6.42,
-        "change_pct": 0.63,
-        "amount": 0.68,
-        "amount_yi": 0.68,
-        "turnover_rate": 2.01,
-        "score": 99.1398,
+        "symbol": "000002.SZ",
+        "code": "000002.SZ",
+        "name": "万科Ａ",
+        "close": 2.53,
+        "change_pct": -6.99,
+        "amount": 9.7,
+        "amount_yi": 9.7,
+        "turnover_rate": 3.88,
+        "score": 99.1316,
         "selected": false
       },
       {
         "rank": 41,
-        "symbol": "000012.SZ",
-        "code": "000012.SZ",
-        "name": "南玻Ａ",
-        "close": 2.89,
-        "change_pct": -1.03,
-        "amount": 0.46,
-        "amount_yi": 0.46,
-        "turnover_rate": 0.81,
-        "score": 99.1178,
+        "symbol": "000006.SZ",
+        "code": "000006.SZ",
+        "name": "深振业Ａ",
+        "close": 4.69,
+        "change_pct": -4.67,
+        "amount": 0.73,
+        "amount_yi": 0.73,
+        "turnover_rate": 1.13,
+        "score": 99.1093,
         "selected": false
       },
       {
         "rank": 42,
-        "symbol": "000014.SZ",
-        "code": "000014.SZ",
-        "name": "沙河股份",
-        "close": 8.19,
-        "change_pct": -0.97,
-        "amount": 0.32,
-        "amount_yi": 0.32,
-        "turnover_rate": 1.61,
-        "score": 99.0957,
+        "symbol": "000007.SZ",
+        "code": "000007.SZ",
+        "name": "全新好",
+        "close": 7.98,
+        "change_pct": -4.43,
+        "amount": 0.49,
+        "amount_yi": 0.49,
+        "turnover_rate": 1.76,
+        "score": 99.0871,
         "selected": false
       },
       {
         "rank": 43,
-        "symbol": "000017.SZ",
-        "code": "000017.SZ",
-        "name": "深中华A",
-        "close": 5.12,
-        "change_pct": 0.59,
-        "amount": 0.65,
-        "amount_yi": 0.65,
-        "turnover_rate": 2.93,
-        "score": 99.0737,
+        "symbol": "000008.SZ",
+        "code": "000008.SZ",
+        "name": "神州高铁",
+        "close": 2.03,
+        "change_pct": 0.0,
+        "amount": 0.23,
+        "amount_yi": 0.23,
+        "turnover_rate": 0.42,
+        "score": 99.0648,
         "selected": false
       },
       {
         "rank": 44,
-        "symbol": "000019.SZ",
-        "code": "000019.SZ",
-        "name": "深粮控股",
-        "close": 5.66,
-        "change_pct": -0.7,
-        "amount": 0.28,
-        "amount_yi": 0.28,
-        "turnover_rate": 0.46,
-        "score": 99.0516,
+        "symbol": "000009.SZ",
+        "code": "000009.SZ",
+        "name": "中国宝安",
+        "close": 6.09,
+        "change_pct": -0.81,
+        "amount": 0.55,
+        "amount_yi": 0.55,
+        "turnover_rate": 0.35,
+        "score": 99.0425,
         "selected": false
       },
       {
         "rank": 45,
-        "symbol": "000020.SZ",
-        "code": "000020.SZ",
-        "name": "深华发Ａ",
-        "close": 8.62,
-        "change_pct": -1.15,
-        "amount": 0.43,
-        "amount_yi": 0.43,
-        "turnover_rate": 2.76,
-        "score": 99.0296,
+        "symbol": "000011.SZ",
+        "code": "000011.SZ",
+        "name": "深物业A",
+        "close": 6.06,
+        "change_pct": -5.61,
+        "amount": 0.75,
+        "amount_yi": 0.75,
+        "turnover_rate": 2.3,
+        "score": 99.0203,
         "selected": false
       }
     ],
@@ -1035,10 +1035,6 @@
   },
   "equity": [
     {
-      "d": "2024-12-04",
-      "nav": 1000000.0
-    },
-    {
       "d": "2024-12-05",
       "nav": 1000000.0
     },
@@ -1048,3993 +1044,3997 @@
     },
     {
       "d": "2024-12-09",
-      "nav": 996741.98
+      "nav": 996836.28
     },
     {
       "d": "2024-12-10",
-      "nav": 1010388.48
+      "nav": 1010478.69
     },
     {
       "d": "2024-12-11",
-      "nav": 1012049.68
+      "nav": 1011911.34
     },
     {
       "d": "2024-12-12",
-      "nav": 1027779.56
+      "nav": 1028258.56
     },
     {
       "d": "2024-12-13",
-      "nav": 1011326.5
+      "nav": 1011330.79
     },
     {
       "d": "2024-12-16",
-      "nav": 1001839.48
+      "nav": 1002306.86
     },
     {
       "d": "2024-12-17",
-      "nav": 974592.22
+      "nav": 975537.17
     },
     {
       "d": "2024-12-18",
-      "nav": 980767.04
+      "nav": 981858.33
     },
     {
       "d": "2024-12-19",
-      "nav": 984242.65
+      "nav": 984796.29
     },
     {
       "d": "2024-12-20",
-      "nav": 993838.69
+      "nav": 994781.05
     },
     {
       "d": "2024-12-23",
-      "nav": 989243.99
+      "nav": 990459.73
     },
     {
       "d": "2024-12-24",
-      "nav": 993837.61
+      "nav": 995058.99
     },
     {
       "d": "2024-12-25",
-      "nav": 973573.87
+      "nav": 974770.35
     },
     {
       "d": "2024-12-26",
-      "nav": 975873.23
+      "nav": 977072.54
     },
     {
       "d": "2024-12-27",
-      "nav": 982082.98
+      "nav": 983289.92
     },
     {
       "d": "2024-12-30",
-      "nav": 973595.13
+      "nav": 975017.54
     },
     {
       "d": "2024-12-31",
-      "nav": 955874.14
+      "nav": 959543.39
     },
     {
       "d": "2025-01-02",
-      "nav": 935861.86
+      "nav": 938997.32
     },
     {
       "d": "2025-01-03",
-      "nav": 908976.04
+      "nav": 911980.33
     },
     {
       "d": "2025-01-06",
-      "nav": 908943.45
+      "nav": 911951.76
     },
     {
       "d": "2025-01-07",
-      "nav": 933950.41
+      "nav": 937041.47
     },
     {
       "d": "2025-01-08",
-      "nav": 921813.09
+      "nav": 924863.98
     },
     {
       "d": "2025-01-09",
-      "nav": 934199.7
+      "nav": 937291.59
     },
     {
       "d": "2025-01-10",
-      "nav": 910474.58
+      "nav": 913487.95
     },
     {
       "d": "2025-01-13",
-      "nav": 921667.26
+      "nav": 923786.23
     },
     {
       "d": "2025-01-14",
-      "nav": 968028.29
+      "nav": 970559.95
     },
     {
       "d": "2025-01-15",
-      "nav": 955042.3
+      "nav": 957466.69
     },
     {
       "d": "2025-01-16",
-      "nav": 962178.44
+      "nav": 963629.04
     },
     {
       "d": "2025-01-17",
-      "nav": 962200.54
+      "nav": 964847.91
     },
     {
       "d": "2025-01-20",
-      "nav": 970498.43
+      "nav": 974113.53
     },
     {
       "d": "2025-01-21",
-      "nav": 964355.61
+      "nav": 967676.34
     },
     {
       "d": "2025-01-22",
-      "nav": 957423.23
+      "nav": 960322.22
     },
     {
       "d": "2025-01-23",
-      "nav": 950178.23
+      "nav": 953856.32
     },
     {
       "d": "2025-01-24",
-      "nav": 953002.01
+      "nav": 957068.81
     },
     {
       "d": "2025-01-27",
-      "nav": 938040.36
+      "nav": 942502.1
     },
     {
       "d": "2025-02-05",
-      "nav": 970551.32
+      "nav": 975684.58
     },
     {
       "d": "2025-02-06",
-      "nav": 999394.05
+      "nav": 1005315.5
     },
     {
       "d": "2025-02-07",
-      "nav": 1029391.44
+      "nav": 1035697.25
     },
     {
       "d": "2025-02-10",
-      "nav": 1080674.57
+      "nav": 1087204.15
     },
     {
       "d": "2025-02-11",
-      "nav": 1062484.14
+      "nav": 1068903.81
     },
     {
       "d": "2025-02-12",
-      "nav": 1071522.75
+      "nav": 1077997.04
     },
     {
       "d": "2025-02-13",
-      "nav": 1066860.63
+      "nav": 1073306.74
     },
     {
       "d": "2025-02-14",
-      "nav": 1054266.93
+      "nav": 1060636.95
     },
     {
       "d": "2025-02-17",
-      "nav": 1100693.13
+      "nav": 1107343.67
     },
     {
       "d": "2025-02-18",
-      "nav": 1085449.44
+      "nav": 1092007.87
     },
     {
       "d": "2025-02-19",
-      "nav": 1108222.51
+      "nav": 1114918.54
     },
     {
       "d": "2025-02-20",
-      "nav": 1112886.92
+      "nav": 1119611.13
     },
     {
       "d": "2025-02-21",
-      "nav": 1109861.33
+      "nav": 1116567.26
     },
     {
       "d": "2025-02-24",
-      "nav": 1123845.46
+      "nav": 1131315.35
     },
     {
       "d": "2025-02-25",
-      "nav": 1130808.72
+      "nav": 1138344.11
     },
     {
       "d": "2025-02-26",
-      "nav": 1154797.21
+      "nav": 1161515.58
     },
     {
       "d": "2025-02-27",
-      "nav": 1150422.67
+      "nav": 1157239.58
     },
     {
       "d": "2025-02-28",
-      "nav": 1127391.34
+      "nav": 1133840.58
     },
     {
       "d": "2025-03-03",
-      "nav": 1111610.38
+      "nav": 1117965.7
     },
     {
       "d": "2025-03-04",
-      "nav": 1122982.94
+      "nav": 1129403.28
     },
     {
       "d": "2025-03-05",
-      "nav": 1123600.6
+      "nav": 1130024.46
     },
     {
       "d": "2025-03-06",
-      "nav": 1137746.54
+      "nav": 1144251.28
     },
     {
       "d": "2025-03-07",
-      "nav": 1131135.24
+      "nav": 1137602.18
     },
     {
       "d": "2025-03-10",
-      "nav": 1156485.66
+      "nav": 1163097.54
     },
     {
       "d": "2025-03-11",
-      "nav": 1158620.74
+      "nav": 1165244.83
     },
     {
       "d": "2025-03-12",
-      "nav": 1159597.74
+      "nav": 1166227.41
     },
     {
       "d": "2025-03-13",
-      "nav": 1162381.15
+      "nav": 1169026.73
     },
     {
       "d": "2025-03-14",
-      "nav": 1189113.18
+      "nav": 1195911.59
     },
     {
       "d": "2025-03-17",
-      "nav": 1197088.83
+      "nav": 1203932.85
     },
     {
       "d": "2025-03-18",
-      "nav": 1206844.33
+      "nav": 1213744.12
     },
     {
       "d": "2025-03-19",
-      "nav": 1202297.11
+      "nav": 1209170.9
     },
     {
       "d": "2025-03-20",
-      "nav": 1204299.95
+      "nav": 1211185.2
     },
     {
       "d": "2025-03-21",
-      "nav": 1196385.17
+      "nav": 1203225.16
     },
     {
       "d": "2025-03-24",
-      "nav": 1169583.7
+      "nav": 1176270.47
     },
     {
       "d": "2025-03-25",
-      "nav": 1173956.46
+      "nav": 1180668.22
     },
     {
       "d": "2025-03-26",
-      "nav": 1184983.13
+      "nav": 1191757.93
     },
     {
       "d": "2025-03-27",
-      "nav": 1186467.87
+      "nav": 1193251.16
     },
     {
       "d": "2025-03-28",
-      "nav": 1170629.33
+      "nav": 1177322.07
     },
     {
       "d": "2025-03-31",
-      "nav": 1150930.37
+      "nav": 1156507.09
     },
     {
       "d": "2025-04-01",
-      "nav": 1172710.51
+      "nav": 1179751.35
     },
     {
       "d": "2025-04-02",
-      "nav": 1165534.12
+      "nav": 1171485.26
     },
     {
       "d": "2025-04-03",
-      "nav": 1167816.29
+      "nav": 1173732.07
     },
     {
       "d": "2025-04-07",
-      "nav": 1033406.54
+      "nav": 1038881.36
     },
     {
       "d": "2025-04-08",
-      "nav": 1032214.7
+      "nav": 1036990.89
     },
     {
       "d": "2025-04-09",
-      "nav": 1060250.71
+      "nav": 1064801.07
     },
     {
       "d": "2025-04-10",
-      "nav": 1095825.32
+      "nav": 1101147.87
     },
     {
       "d": "2025-04-11",
-      "nav": 1115032.34
+      "nav": 1121069.76
     },
     {
       "d": "2025-04-14",
-      "nav": 1134677.87
+      "nav": 1141110.7
     },
     {
       "d": "2025-04-15",
-      "nav": 1138213.49
+      "nav": 1144058.85
     },
     {
       "d": "2025-04-16",
-      "nav": 1122792.45
+      "nav": 1128116.69
     },
     {
       "d": "2025-04-17",
-      "nav": 1124395.88
+      "nav": 1129381.55
     },
     {
       "d": "2025-04-18",
-      "nav": 1115871.24
+      "nav": 1122070.93
     },
     {
       "d": "2025-04-21",
-      "nav": 1132081.27
+      "nav": 1138506.27
     },
     {
       "d": "2025-04-22",
-      "nav": 1137325.97
+      "nav": 1143780.74
     },
     {
       "d": "2025-04-23",
-      "nav": 1144544.99
+      "nav": 1151040.73
     },
     {
       "d": "2025-04-24",
-      "nav": 1124846.77
+      "nav": 1131230.71
     },
     {
       "d": "2025-04-25",
-      "nav": 1133886.7
+      "nav": 1140321.94
     },
     {
       "d": "2025-04-28",
-      "nav": 1105603.67
+      "nav": 1111878.4
     },
     {
       "d": "2025-04-29",
-      "nav": 1103583.61
+      "nav": 1109846.87
     },
     {
       "d": "2025-04-30",
-      "nav": 1119431.05
+      "nav": 1125784.25
     },
     {
       "d": "2025-05-06",
-      "nav": 1138344.5
+      "nav": 1144805.04
     },
     {
       "d": "2025-05-07",
-      "nav": 1140274.57
+      "nav": 1146746.07
     },
     {
       "d": "2025-05-08",
-      "nav": 1150185.04
+      "nav": 1156712.78
     },
     {
       "d": "2025-05-09",
-      "nav": 1147202.09
+      "nav": 1153712.91
     },
     {
       "d": "2025-05-12",
-      "nav": 1167223.4
+      "nav": 1173847.84
     },
     {
       "d": "2025-05-13",
-      "nav": 1165817.17
+      "nav": 1172433.63
     },
     {
       "d": "2025-05-14",
-      "nav": 1159924.54
+      "nav": 1166507.56
     },
     {
       "d": "2025-05-15",
-      "nav": 1135424.15
+      "nav": 1141868.12
     },
     {
       "d": "2025-05-16",
-      "nav": 1142848.89
+      "nav": 1149335.0
     },
     {
       "d": "2025-05-19",
-      "nav": 1148175.68
+      "nav": 1154692.02
     },
     {
       "d": "2025-05-20",
-      "nav": 1157469.17
+      "nav": 1164038.25
     },
     {
       "d": "2025-05-21",
-      "nav": 1150544.96
+      "nav": 1157074.74
     },
     {
       "d": "2025-05-22",
-      "nav": 1139372.15
+      "nav": 1145838.53
     },
     {
       "d": "2025-05-23",
-      "nav": 1121398.59
+      "nav": 1127762.96
     },
     {
       "d": "2025-05-26",
-      "nav": 1135252.67
+      "nav": 1141695.66
     },
     {
       "d": "2025-05-27",
-      "nav": 1132412.53
+      "nav": 1138839.41
     },
     {
       "d": "2025-05-28",
-      "nav": 1126484.43
+      "nav": 1132877.66
     },
     {
       "d": "2025-05-29",
-      "nav": 1147470.78
+      "nav": 1153983.12
     },
     {
       "d": "2025-05-30",
-      "nav": 1130038.65
+      "nav": 1136452.06
     },
     {
       "d": "2025-06-03",
-      "nav": 1135464.76
+      "nav": 1141908.96
     },
     {
       "d": "2025-06-04",
-      "nav": 1154221.45
+      "nav": 1160772.1
     },
     {
       "d": "2025-06-05",
-      "nav": 1161738.01
+      "nav": 1168331.32
     },
     {
       "d": "2025-06-06",
-      "nav": 1162968.51
+      "nav": 1169568.81
     },
     {
       "d": "2025-06-09",
-      "nav": 1184795.81
+      "nav": 1191519.98
     },
     {
       "d": "2025-06-10",
-      "nav": 1168331.5
+      "nav": 1174962.23
     },
     {
       "d": "2025-06-11",
-      "nav": 1181570.56
+      "nav": 1188276.43
     },
     {
       "d": "2025-06-12",
-      "nav": 1175917.98
+      "nav": 1182591.77
     },
     {
       "d": "2025-06-13",
-      "nav": 1154122.13
+      "nav": 1160672.22
     },
     {
       "d": "2025-06-16",
-      "nav": 1171978.78
+      "nav": 1178630.22
     },
     {
       "d": "2025-06-17",
-      "nav": 1173506.41
+      "nav": 1180166.51
     },
     {
       "d": "2025-06-18",
-      "nav": 1206708.84
+      "nav": 1213557.38
     },
     {
       "d": "2025-06-19",
-      "nav": 1199194.88
+      "nav": 1206000.77
     },
     {
       "d": "2025-06-20",
-      "nav": 1195828.45
+      "nav": 1202615.24
     },
     {
       "d": "2025-06-23",
-      "nav": 1210848.97
+      "nav": 1217721.0
     },
     {
       "d": "2025-06-24",
-      "nav": 1257021.23
+      "nav": 1264155.31
     },
     {
       "d": "2025-06-25",
-      "nav": 1286806.84
+      "nav": 1294109.97
     },
     {
       "d": "2025-06-26",
-      "nav": 1280659.89
+      "nav": 1287928.13
     },
     {
       "d": "2025-06-27",
-      "nav": 1288284.38
+      "nav": 1295595.9
     },
     {
       "d": "2025-06-30",
-      "nav": 1302857.17
+      "nav": 1310251.38
     },
     {
       "d": "2025-07-01",
-      "nav": 1294701.51
+      "nav": 1302049.44
     },
     {
       "d": "2025-07-02",
-      "nav": 1291887.8
+      "nav": 1299219.76
     },
     {
       "d": "2025-07-03",
-      "nav": 1290381.93
+      "nav": 1297705.35
     },
     {
       "d": "2025-07-04",
-      "nav": 1273595.36
+      "nav": 1280823.5
     },
     {
       "d": "2025-07-07",
-      "nav": 1276321.95
+      "nav": 1283565.57
     },
     {
       "d": "2025-07-08",
-      "nav": 1296421.08
+      "nav": 1303778.77
     },
     {
       "d": "2025-07-09",
-      "nav": 1297158.45
+      "nav": 1304520.33
     },
     {
       "d": "2025-07-10",
-      "nav": 1293249.14
+      "nav": 1300588.83
     },
     {
       "d": "2025-07-11",
-      "nav": 1313238.67
+      "nav": 1320691.81
     },
     {
       "d": "2025-07-14",
-      "nav": 1329852.33
+      "nav": 1336652.52
     },
     {
       "d": "2025-07-15",
-      "nav": 1328863.45
+      "nav": 1334179.86
     },
     {
       "d": "2025-07-16",
-      "nav": 1356485.55
+      "nav": 1361709.88
     },
     {
       "d": "2025-07-17",
-      "nav": 1384178.38
+      "nav": 1389092.99
     },
     {
       "d": "2025-07-18",
-      "nav": 1393775.73
+      "nav": 1398325.58
     },
     {
       "d": "2025-07-21",
-      "nav": 1423785.26
+      "nav": 1428400.87
     },
     {
       "d": "2025-07-22",
-      "nav": 1428760.82
+      "nav": 1433570.41
     },
     {
       "d": "2025-07-23",
-      "nav": 1420861.5
+      "nav": 1425337.02
     },
     {
       "d": "2025-07-24",
-      "nav": 1440224.37
+      "nav": 1445050.38
     },
     {
       "d": "2025-07-25",
-      "nav": 1449944.03
+      "nav": 1453843.78
     },
     {
       "d": "2025-07-28",
-      "nav": 1454586.08
+      "nav": 1458795.94
     },
     {
       "d": "2025-07-29",
-      "nav": 1466348.46
+      "nav": 1470592.37
     },
     {
       "d": "2025-07-30",
-      "nav": 1457742.48
+      "nav": 1461961.48
     },
     {
       "d": "2025-07-31",
-      "nav": 1452495.34
+      "nav": 1456699.16
     },
     {
       "d": "2025-08-01",
-      "nav": 1451595.82
+      "nav": 1455797.02
     },
     {
       "d": "2025-08-04",
-      "nav": 1476016.52
+      "nav": 1476709.47
     },
     {
       "d": "2025-08-05",
-      "nav": 1477347.09
+      "nav": 1478464.83
     },
     {
       "d": "2025-08-06",
-      "nav": 1506671.11
+      "nav": 1507713.92
     },
     {
       "d": "2025-08-07",
-      "nav": 1511003.01
+      "nav": 1508822.68
     },
     {
       "d": "2025-08-08",
-      "nav": 1497285.79
+      "nav": 1494407.84
     },
     {
       "d": "2025-08-11",
-      "nav": 1520110.66
+      "nav": 1516535.37
     },
     {
       "d": "2025-08-12",
-      "nav": 1530160.03
+      "nav": 1525859.06
     },
     {
       "d": "2025-08-13",
-      "nav": 1550358.96
+      "nav": 1543518.55
     },
     {
       "d": "2025-08-14",
-      "nav": 1526688.57
+      "nav": 1516204.42
     },
     {
       "d": "2025-08-15",
-      "nav": 1555318.99
+      "nav": 1545006.18
     },
     {
       "d": "2025-08-18",
-      "nav": 1604514.46
+      "nav": 1594130.09
     },
     {
       "d": "2025-08-19",
-      "nav": 1630159.8
+      "nav": 1619609.45
     },
     {
       "d": "2025-08-20",
-      "nav": 1649458.03
+      "nav": 1638782.78
     },
     {
       "d": "2025-08-21",
-      "nav": 1651500.25
+      "nav": 1640811.79
     },
     {
       "d": "2025-08-22",
-      "nav": 1682799.41
+      "nav": 1671908.39
     },
     {
       "d": "2025-08-25",
-      "nav": 1717225.18
+      "nav": 1706307.24
     },
     {
       "d": "2025-08-26",
-      "nav": 1731210.92
+      "nav": 1719650.78
     },
     {
       "d": "2025-08-27",
-      "nav": 1688839.37
+      "nav": 1678141.55
     },
     {
       "d": "2025-08-28",
-      "nav": 1709368.28
+      "nav": 1699142.13
     },
     {
       "d": "2025-08-29",
-      "nav": 1713387.87
+      "nav": 1702296.6
     },
     {
       "d": "2025-09-01",
-      "nav": 1742756.49
+      "nav": 1731408.85
     },
     {
       "d": "2025-09-02",
-      "nav": 1737723.14
+      "nav": 1726408.28
     },
     {
       "d": "2025-09-03",
-      "nav": 1729276.3
+      "nav": 1718016.44
     },
     {
       "d": "2025-09-04",
-      "nav": 1736199.59
+      "nav": 1724894.65
     },
     {
       "d": "2025-09-05",
-      "nav": 1784278.1
+      "nav": 1772660.11
     },
     {
       "d": "2025-09-08",
-      "nav": 1828804.16
+      "nav": 1816385.17
     },
     {
       "d": "2025-09-09",
-      "nav": 1804903.01
+      "nav": 1790791.11
     },
     {
       "d": "2025-09-10",
-      "nav": 1802654.36
+      "nav": 1788052.39
     },
     {
       "d": "2025-09-11",
-      "nav": 1827629.28
+      "nav": 1813627.1
     },
     {
       "d": "2025-09-12",
-      "nav": 1823392.16
+      "nav": 1807232.58
     },
     {
       "d": "2025-09-15",
-      "nav": 1822275.46
+      "nav": 1807532.65
     },
     {
       "d": "2025-09-16",
-      "nav": 1841678.87
+      "nav": 1829540.62
     },
     {
       "d": "2025-09-17",
-      "nav": 1873353.9
+      "nav": 1865260.32
     },
     {
       "d": "2025-09-18",
-      "nav": 1853073.21
+      "nav": 1854178.14
     },
     {
       "d": "2025-09-19",
-      "nav": 1829661.94
+      "nav": 1823149.08
     },
     {
       "d": "2025-09-22",
-      "nav": 1812536.6
+      "nav": 1806344.25
     },
     {
       "d": "2025-09-23",
-      "nav": 1781402.54
+      "nav": 1775316.56
     },
     {
       "d": "2025-09-24",
-      "nav": 1801459.25
+      "nav": 1795304.75
     },
     {
       "d": "2025-09-25",
-      "nav": 1784716.89
+      "nav": 1778619.58
     },
     {
       "d": "2025-09-26",
-      "nav": 1788733.11
+      "nav": 1782622.09
     },
     {
       "d": "2025-09-29",
-      "nav": 1807607.19
+      "nav": 1801431.68
     },
     {
       "d": "2025-09-30",
-      "nav": 1805472.55
+      "nav": 1799304.33
     },
     {
       "d": "2025-10-09",
-      "nav": 1813368.7
+      "nav": 1807173.51
     },
     {
       "d": "2025-10-10",
-      "nav": 1831353.53
+      "nav": 1825096.89
     },
     {
       "d": "2025-10-13",
-      "nav": 1852039.87
+      "nav": 1845712.56
     },
     {
       "d": "2025-10-14",
-      "nav": 1841194.14
+      "nav": 1834903.89
     },
     {
       "d": "2025-10-15",
-      "nav": 1865638.72
+      "nav": 1859264.95
     },
     {
       "d": "2025-10-16",
-      "nav": 1849292.18
+      "nav": 1842974.25
     },
     {
       "d": "2025-10-17",
-      "nav": 1827665.84
+      "nav": 1821421.8
     },
     {
       "d": "2025-10-20",
-      "nav": 1845696.23
+      "nav": 1839390.6
     },
     {
       "d": "2025-10-21",
-      "nav": 1903877.7
+      "nav": 1897373.29
     },
     {
       "d": "2025-10-22",
-      "nav": 1905342.25
+      "nav": 1898832.83
     },
     {
       "d": "2025-10-23",
-      "nav": 1915311.74
+      "nav": 1908768.27
     },
     {
       "d": "2025-10-24",
-      "nav": 1932644.15
+      "nav": 1926041.47
     },
     {
       "d": "2025-10-27",
-      "nav": 1942531.81
+      "nav": 1936698.3
     },
     {
       "d": "2025-10-28",
-      "nav": 1970905.94
+      "nav": 1965420.83
     },
     {
       "d": "2025-10-29",
-      "nav": 1992728.05
+      "nav": 1987301.62
     },
     {
       "d": "2025-10-30",
-      "nav": 1957557.86
+      "nav": 1952037.33
     },
     {
       "d": "2025-10-31",
-      "nav": 1999758.73
+      "nav": 1995392.95
     },
     {
       "d": "2025-11-03",
-      "nav": 2022306.51
+      "nav": 2016759.34
     },
     {
       "d": "2025-11-04",
-      "nav": 1993165.86
+      "nav": 1984471.84
     },
     {
       "d": "2025-11-05",
-      "nav": 2012768.92
+      "nav": 2001059.88
     },
     {
       "d": "2025-11-06",
-      "nav": 2023027.32
+      "nav": 2010663.87
     },
     {
       "d": "2025-11-07",
-      "nav": 2022472.98
+      "nav": 2008280.06
     },
     {
       "d": "2025-11-10",
-      "nav": 2038474.98
+      "nav": 2023301.37
     },
     {
       "d": "2025-11-11",
-      "nav": 2043241.17
+      "nav": 2028032.08
     },
     {
       "d": "2025-11-12",
-      "nav": 2035090.97
+      "nav": 2019942.55
     },
     {
       "d": "2025-11-13",
-      "nav": 2062119.83
+      "nav": 2046770.22
     },
     {
       "d": "2025-11-14",
-      "nav": 2046869.59
+      "nav": 2031633.49
     },
     {
       "d": "2025-11-17",
-      "nav": 2055593.06
+      "nav": 2040292.02
     },
     {
       "d": "2025-11-18",
-      "nav": 2085858.53
+      "nav": 2070332.21
     },
     {
       "d": "2025-11-19",
-      "nav": 2065283.54
+      "nav": 2049910.37
     },
     {
       "d": "2025-11-20",
-      "nav": 2033470.59
+      "nav": 2018334.23
     },
     {
       "d": "2025-11-21",
-      "nav": 1978121.06
+      "nav": 1963396.7
     },
     {
       "d": "2025-11-24",
-      "nav": 2017786.23
+      "nav": 2002766.62
     },
     {
       "d": "2025-11-25",
-      "nav": 2040676.89
+      "nav": 2025486.88
     },
     {
       "d": "2025-11-26",
-      "nav": 2025564.02
+      "nav": 2010486.51
     },
     {
       "d": "2025-11-27",
-      "nav": 2049143.56
+      "nav": 2033890.53
     },
     {
       "d": "2025-11-28",
-      "nav": 2077695.89
+      "nav": 2062230.33
     },
     {
       "d": "2025-12-01",
-      "nav": 2111474.59
+      "nav": 2095757.6
     },
     {
       "d": "2025-12-02",
-      "nav": 2096902.76
+      "nav": 2081294.24
     },
     {
       "d": "2025-12-03",
-      "nav": 2065740.22
+      "nav": 2050363.66
     },
     {
       "d": "2025-12-04",
-      "nav": 2062920.62
+      "nav": 2047565.04
     },
     {
       "d": "2025-12-05",
-      "nav": 2093341.63
+      "nav": 2077759.61
     },
     {
       "d": "2025-12-08",
-      "nav": 2128923.26
+      "nav": 2113076.38
     },
     {
       "d": "2025-12-09",
-      "nav": 2113424.57
+      "nav": 2097693.06
     },
     {
       "d": "2025-12-10",
-      "nav": 2117385.79
+      "nav": 2101624.79
     },
     {
       "d": "2025-12-11",
-      "nav": 2093737.94
+      "nav": 2078152.97
     },
     {
       "d": "2025-12-12",
-      "nav": 2113186.89
+      "nav": 2097457.15
     },
     {
       "d": "2025-12-15",
-      "nav": 2094108.79
+      "nav": 2078521.06
     },
     {
       "d": "2025-12-16",
-      "nav": 2082510.41
+      "nav": 2067009.02
     },
     {
       "d": "2025-12-17",
-      "nav": 2107496.77
+      "nav": 2091809.38
     },
     {
       "d": "2025-12-18",
-      "nav": 2118302.24
+      "nav": 2102534.42
     },
     {
       "d": "2025-12-19",
-      "nav": 2156673.14
+      "nav": 2140619.7
     },
     {
       "d": "2025-12-22",
-      "nav": 2180871.05
+      "nav": 2164571.27
     },
     {
       "d": "2025-12-23",
-      "nav": 2166814.52
+      "nav": 2149973.13
     },
     {
       "d": "2025-12-24",
-      "nav": 2197839.26
+      "nav": 2180864.56
     },
     {
       "d": "2025-12-25",
-      "nav": 2222324.5
+      "nav": 2206445.74
     },
     {
       "d": "2025-12-26",
-      "nav": 2213124.19
+      "nav": 2197125.0
     },
     {
       "d": "2025-12-29",
-      "nav": 2218220.08
+      "nav": 2202232.51
     },
     {
       "d": "2025-12-30",
-      "nav": 2224989.66
+      "nav": 2208953.3
     },
     {
       "d": "2025-12-31",
-      "nav": 2229456.88
+      "nav": 2213388.33
     },
     {
       "d": "2026-01-05",
-      "nav": 2273677.77
+      "nav": 2257290.5
     },
     {
       "d": "2026-01-06",
-      "nav": 2310609.75
+      "nav": 2293956.3
     },
     {
       "d": "2026-01-07",
-      "nav": 2305051.98
+      "nav": 2288438.58
     },
     {
       "d": "2026-01-08",
-      "nav": 2331191.71
+      "nav": 2314389.91
     },
     {
       "d": "2026-01-09",
-      "nav": 2354791.1
+      "nav": 2337819.21
     },
     {
       "d": "2026-01-12",
-      "nav": 2402042.5
+      "nav": 2384730.06
     },
     {
       "d": "2026-01-13",
-      "nav": 2383935.74
+      "nav": 2366753.8
     },
     {
       "d": "2026-01-14",
-      "nav": 2399385.01
+      "nav": 2382091.72
     },
     {
       "d": "2026-01-15",
-      "nav": 2403151.31
+      "nav": 2385830.87
     },
     {
       "d": "2026-01-16",
-      "nav": 2416859.15
+      "nav": 2399439.91
     },
     {
       "d": "2026-01-19",
-      "nav": 2460288.07
+      "nav": 2443574.6
     },
     {
       "d": "2026-01-20",
-      "nav": 2439726.91
+      "nav": 2419019.06
     },
     {
       "d": "2026-01-21",
-      "nav": 2449265.47
+      "nav": 2426659.53
     },
     {
       "d": "2026-01-22",
-      "nav": 2480222.97
+      "nav": 2456349.31
     },
     {
       "d": "2026-01-23",
-      "nav": 2504944.1
+      "nav": 2481218.11
     },
     {
       "d": "2026-01-26",
-      "nav": 2498066.96
+      "nav": 2474405.9
     },
     {
       "d": "2026-01-27",
-      "nav": 2498244.35
+      "nav": 2474581.61
     },
     {
       "d": "2026-01-28",
-      "nav": 2502552.03
+      "nav": 2478848.49
     },
     {
       "d": "2026-01-29",
-      "nav": 2514141.05
+      "nav": 2490327.73
     },
     {
       "d": "2026-01-30",
-      "nav": 2584030.47
+      "nav": 2559555.18
     },
     {
       "d": "2026-02-02",
-      "nav": 2524038.74
+      "nav": 2500131.68
     },
     {
       "d": "2026-02-03",
-      "nav": 2563397.15
+      "nav": 2539117.29
     },
     {
       "d": "2026-02-04",
-      "nav": 2588946.85
+      "nav": 2564425.0
     },
     {
       "d": "2026-02-05",
-      "nav": 2573652.29
+      "nav": 2549275.29
     },
     {
       "d": "2026-02-06",
-      "nav": 2593179.04
+      "nav": 2568617.1
     },
     {
       "d": "2026-02-09",
-      "nav": 2646659.04
+      "nav": 2621590.55
     },
     {
       "d": "2026-02-10",
-      "nav": 2669585.96
+      "nav": 2644300.31
     },
     {
       "d": "2026-02-11",
-      "nav": 2644820.6
+      "nav": 2619769.52
     },
     {
       "d": "2026-02-12",
-      "nav": 2612661.88
+      "nav": 2587915.4
     },
     {
       "d": "2026-02-13",
-      "nav": 2604053.34
+      "nav": 2579388.39
     },
     {
       "d": "2026-02-24",
-      "nav": 2641794.5
+      "nav": 2618878.84
     },
     {
       "d": "2026-02-25",
-      "nav": 2677871.47
+      "nav": 2653028.26
     },
     {
       "d": "2026-02-26",
-      "nav": 2682105.01
+      "nav": 2658936.17
     },
     {
       "d": "2026-02-27",
-      "nav": 2710119.42
+      "nav": 2685104.22
     },
     {
       "d": "2026-03-02",
-      "nav": 2632365.3
+      "nav": 2608880.57
     },
     {
       "d": "2026-03-03",
-      "nav": 2563982.97
+      "nav": 2541108.32
     },
     {
       "d": "2026-03-04",
-      "nav": 2541462.41
+      "nav": 2518788.67
     },
     {
       "d": "2026-03-05",
-      "nav": 2576037.55
+      "nav": 2553055.34
     },
     {
       "d": "2026-03-06",
-      "nav": 2648249.64
+      "nav": 2624623.2
     },
     {
       "d": "2026-03-09",
-      "nav": 2632830.0
+      "nav": 2609341.12
     },
     {
       "d": "2026-03-10",
-      "nav": 2671445.3
+      "nav": 2647611.91
     },
     {
       "d": "2026-03-11",
-      "nav": 2673617.5
+      "nav": 2649764.73
     },
     {
       "d": "2026-03-12",
-      "nav": 2661569.51
+      "nav": 2637824.23
     },
     {
       "d": "2026-03-13",
-      "nav": 2639579.62
+      "nav": 2616030.53
     },
     {
       "d": "2026-03-16",
-      "nav": 2652504.97
+      "nav": 2628840.56
     },
     {
       "d": "2026-03-17",
-      "nav": 2625532.04
+      "nav": 2602108.27
     },
     {
       "d": "2026-03-18",
-      "nav": 2647565.34
+      "nav": 2623945.0
     },
     {
       "d": "2026-03-19",
-      "nav": 2599087.75
+      "nav": 2575899.91
     },
     {
       "d": "2026-03-20",
-      "nav": 2538393.63
+      "nav": 2515747.27
     },
     {
       "d": "2026-03-23",
-      "nav": 2413269.29
+      "nav": 2391739.23
     },
     {
       "d": "2026-03-24",
-      "nav": 2496153.17
+      "nav": 2473883.65
     },
     {
       "d": "2026-03-25",
-      "nav": 2537935.78
+      "nav": 2515293.5
     },
     {
       "d": "2026-03-26",
-      "nav": 2492626.1
+      "nav": 2470388.05
     },
     {
       "d": "2026-03-27",
-      "nav": 2555279.49
+      "nav": 2532482.48
     },
     {
       "d": "2026-03-30",
-      "nav": 2558767.03
+      "nav": 2535938.91
     },
     {
       "d": "2026-03-31",
-      "nav": 2530083.03
+      "nav": 2507510.81
     },
     {
       "d": "2026-04-01",
-      "nav": 2575295.88
+      "nav": 2552320.29
     },
     {
       "d": "2026-04-02",
-      "nav": 2533696.17
+      "nav": 2511091.71
     },
     {
       "d": "2026-04-03",
-      "nav": 2469312.03
+      "nav": 2447281.98
     },
     {
       "d": "2026-04-07",
-      "nav": 2492888.11
+      "nav": 2470670.33
     },
     {
       "d": "2026-04-08",
-      "nav": 2585803.09
+      "nav": 2563995.28
     },
     {
       "d": "2026-04-09",
-      "nav": 2536307.67
+      "nav": 2514242.75
     },
     {
       "d": "2026-04-10",
-      "nav": 2589741.41
+      "nav": 2567705.07
     },
     {
       "d": "2026-04-13",
-      "nav": 2592852.43
+      "nav": 2569320.82
     },
     {
       "d": "2026-04-14",
-      "nav": 2631709.89
+      "nav": 2610146.68
     },
     {
       "d": "2026-04-15",
-      "nav": 2624842.77
+      "nav": 2604580.12
     },
     {
       "d": "2026-04-16",
-      "nav": 2662084.1
+      "nav": 2642286.78
     },
     {
       "d": "2026-04-17",
-      "nav": 2673733.37
+      "nav": 2653532.74
     },
     {
       "d": "2026-04-20",
-      "nav": 2689295.96
+      "nav": 2669438.68
     },
     {
       "d": "2026-04-21",
-      "nav": 2698047.25
+      "nav": 2678413.53
     },
     {
       "d": "2026-04-22",
-      "nav": 2682860.29
+      "nav": 2663229.59
     },
     {
       "d": "2026-04-23",
-      "nav": 2650752.8
+      "nav": 2631083.86
     },
     {
       "d": "2026-04-24",
-      "nav": 2648191.82
+      "nav": 2628848.44
     },
     {
       "d": "2026-04-27",
-      "nav": 2679621.23
+      "nav": 2660185.27
     },
     {
       "d": "2026-04-28",
-      "nav": 2624206.73
+      "nav": 2605172.71
     },
     {
       "d": "2026-04-29",
-      "nav": 2651972.54
+      "nav": 2632737.13
     },
     {
       "d": "2026-04-30",
-      "nav": 2650020.48
+      "nav": 2630799.23
     },
     {
       "d": "2026-05-06",
-      "nav": 2673855.0
+      "nav": 2654460.87
     },
     {
       "d": "2026-05-07",
-      "nav": 2743802.42
+      "nav": 2723900.94
     },
     {
       "d": "2026-05-08",
-      "nav": 2815847.17
+      "nav": 2795423.14
     },
     {
       "d": "2026-05-11",
-      "nav": 2823400.17
+      "nav": 2797166.22
     },
     {
       "d": "2026-05-12",
-      "nav": 2777316.17
+      "nav": 2751275.04
     },
     {
       "d": "2026-05-13",
-      "nav": 2825752.61
+      "nav": 2797446.55
     },
     {
       "d": "2026-05-14",
-      "nav": 2764018.69
+      "nav": 2732769.42
     },
     {
       "d": "2026-05-15",
-      "nav": 2799264.33
+      "nav": 2770610.84
     },
     {
       "d": "2026-05-18",
-      "nav": 2811641.71
+      "nav": 2780715.79
     },
     {
       "d": "2026-05-19",
-      "nav": 2865833.38
+      "nav": 2828574.38
     },
     {
       "d": "2026-05-20",
-      "nav": 2843141.29
+      "nav": 2807507.47
     },
     {
       "d": "2026-05-21",
-      "nav": 2778240.08
+      "nav": 2746823.26
     },
     {
       "d": "2026-05-22",
-      "nav": 2818149.91
+      "nav": 2787268.93
     },
     {
       "d": "2026-05-25",
-      "nav": 2833234.34
+      "nav": 2804920.78
     },
     {
       "d": "2026-05-26",
-      "nav": 2785688.89
+      "nav": 2757850.47
     },
     {
       "d": "2026-05-27",
-      "nav": 2727012.77
+      "nav": 2699760.73
     },
     {
       "d": "2026-05-28",
-      "nav": 2745262.71
+      "nav": 2717828.29
     },
     {
       "d": "2026-05-29",
-      "nav": 2692907.39
+      "nav": 2665996.17
     },
     {
       "d": "2026-06-01",
-      "nav": 2747808.53
+      "nav": 2720348.67
     },
     {
       "d": "2026-06-02",
-      "nav": 2733988.88
+      "nav": 2706667.13
     },
     {
       "d": "2026-06-03",
-      "nav": 2742878.06
+      "nav": 2715467.47
     },
     {
       "d": "2026-06-04",
-      "nav": 2696763.95
+      "nav": 2669814.19
     },
     {
       "d": "2026-06-05",
-      "nav": 2695924.81
+      "nav": 2668983.44
     },
     {
       "d": "2026-06-08",
-      "nav": 2606744.72
+      "nav": 2580694.57
     },
     {
       "d": "2026-06-09",
-      "nav": 2650961.22
+      "nav": 2624469.19
     },
     {
       "d": "2026-06-10",
-      "nav": 2629528.18
+      "nav": 2603250.34
     },
     {
       "d": "2026-06-11",
-      "nav": 2577377.04
+      "nav": 2551620.37
     },
     {
       "d": "2026-06-12",
-      "nav": 2610768.1
+      "nav": 2584677.74
     },
     {
       "d": "2026-06-15",
-      "nav": 2655873.35
+      "nav": 2629332.23
     },
     {
       "d": "2026-06-16",
-      "nav": 2655725.57
+      "nav": 2629185.93
     },
     {
       "d": "2026-06-17",
-      "nav": 2609834.0
+      "nav": 2583752.97
     },
     {
       "d": "2026-06-18",
-      "nav": 2552447.99
+      "nav": 2526940.44
     },
     {
       "d": "2026-06-22",
-      "nav": 2571582.25
+      "nav": 2549473.26
     },
     {
       "d": "2026-06-23",
-      "nav": 2553885.6
+      "nav": 2530453.79
     },
     {
       "d": "2026-06-24",
-      "nav": 2520299.52
+      "nav": 2495526.06
     },
     {
       "d": "2026-06-25",
-      "nav": 2470908.06
+      "nav": 2446247.76
     },
     {
       "d": "2026-06-26",
-      "nav": 2428263.61
+      "nav": 2400287.54
     },
     {
       "d": "2026-06-29",
-      "nav": 2446841.52
+      "nav": 2418406.93
     },
     {
       "d": "2026-06-30",
-      "nav": 2487111.62
+      "nav": 2458209.05
     },
     {
       "d": "2026-07-01",
-      "nav": 2584893.52
+      "nav": 2554854.63
     },
     {
       "d": "2026-07-02",
-      "nav": 2610501.5
+      "nav": 2580165.02
     },
     {
       "d": "2026-07-03",
-      "nav": 2634015.31
+      "nav": 2603405.59
     },
     {
       "d": "2026-07-06",
-      "nav": 2605303.17
+      "nav": 2573538.62
     },
     {
       "d": "2026-07-07",
-      "nav": 2529459.89
+      "nav": 2499098.11
     },
     {
       "d": "2026-07-08",
-      "nav": 2515824.9
+      "nav": 2483838.14
     },
     {
       "d": "2026-07-09",
-      "nav": 2516878.63
+      "nav": 2485422.19
     },
     {
       "d": "2026-07-10",
-      "nav": 2571477.29
+      "nav": 2544601.24
     },
     {
       "d": "2026-07-13",
-      "nav": 2456504.68
+      "nav": 2430638.21
     },
     {
       "d": "2026-07-14",
-      "nav": 2487986.55
+      "nav": 2463660.39
     },
     {
       "d": "2026-07-15",
-      "nav": 2517814.7
+      "nav": 2493114.08
     },
     {
       "d": "2026-07-16",
-      "nav": 2545028.53
+      "nav": 2521000.34
     },
     {
       "d": "2026-07-17",
-      "nav": 2427520.17
+      "nav": 2404662.28
     },
     {
       "d": "2026-07-20",
-      "nav": 2399692.26
+      "nav": 2376859.31
     },
     {
       "d": "2026-07-21",
-      "nav": 2405990.27
+      "nav": 2383097.39
     },
     {
       "d": "2026-07-22",
-      "nav": 2427525.88
+      "nav": 2404428.09
     },
     {
       "d": "2026-07-23",
-      "nav": 2491418.9
+      "nav": 2467713.18
     },
     {
       "d": "2026-07-24",
-      "nav": 2419390.29
+      "nav": 2396369.92
     },
     {
       "d": "2026-07-27",
-      "nav": 2510378.03
+      "nav": 2486254.18
     },
     {
       "d": "2026-07-28",
-      "nav": 2511569.44
+      "nav": 2483465.68
     },
     {
       "d": "2026-07-29",
-      "nav": 2548932.19
+      "nav": 2504280.75
     },
     {
       "d": "2026-07-30",
-      "nav": 2482563.99
+      "nav": 2438618.16
     },
     {
       "d": "2026-07-31",
-      "nav": 2587709.3
+      "nav": 2542517.03
     },
     {
       "d": "2026-08-03",
-      "nav": 2623631.02
+      "nav": 2582518.66
     },
     {
       "d": "2026-08-04",
-      "nav": 2759389.13
+      "nav": 2716149.44
     },
     {
       "d": "2026-08-05",
-      "nav": 2860160.7
+      "nav": 2815341.91
     },
     {
       "d": "2026-08-06",
-      "nav": 2927504.58
+      "nav": 2881630.52
     },
     {
       "d": "2026-08-07",
-      "nav": 2989738.01
+      "nav": 2942888.75
     },
     {
       "d": "2026-08-10",
-      "nav": 3044468.56
+      "nav": 2996761.67
     },
     {
       "d": "2026-08-11",
-      "nav": 3056845.88
+      "nav": 3008945.04
     },
     {
       "d": "2026-08-12",
-      "nav": 3139010.84
+      "nav": 3089822.47
     },
     {
       "d": "2026-08-13",
-      "nav": 3129937.93
+      "nav": 3080891.73
     },
     {
       "d": "2026-08-14",
-      "nav": 3079880.13
+      "nav": 3031618.34
     },
     {
       "d": "2026-08-17",
-      "nav": 3134755.55
+      "nav": 3085633.86
     },
     {
       "d": "2026-08-18",
-      "nav": 3136163.5
+      "nav": 3087019.75
     },
     {
       "d": "2026-08-19",
-      "nav": 3008784.35
+      "nav": 2961636.63
     },
     {
       "d": "2026-08-20",
-      "nav": 3046011.37
+      "nav": 2998280.3
     },
     {
       "d": "2026-08-21",
-      "nav": 3058865.28
+      "nav": 3010932.79
     },
     {
       "d": "2026-08-24",
-      "nav": 3039146.71
+      "nav": 2991523.21
     },
     {
       "d": "2026-08-25",
-      "nav": 3078574.92
+      "nav": 3030333.59
     },
     {
       "d": "2026-08-26",
-      "nav": 3087396.26
+      "nav": 3039016.69
     },
     {
       "d": "2026-08-27",
-      "nav": 3156280.11
+      "nav": 3106821.13
     },
     {
       "d": "2026-08-28",
-      "nav": 3159281.84
+      "nav": 3109775.82
     },
     {
       "d": "2026-08-31",
-      "nav": 3230608.01
+      "nav": 3179984.31
     },
     {
       "d": "2026-09-01",
-      "nav": 3185860.32
+      "nav": 3135937.82
     },
     {
       "d": "2026-09-02",
-      "nav": 3189174.23
+      "nav": 3139199.8
     },
     {
       "d": "2026-09-03",
-      "nav": 3205713.63
+      "nav": 3155480.02
     },
     {
       "d": "2026-09-04",
-      "nav": 3145998.85
+      "nav": 3096700.98
     },
     {
       "d": "2026-09-07",
-      "nav": 3184968.38
+      "nav": 3135059.86
     },
     {
       "d": "2026-09-08",
-      "nav": 3206555.5
+      "nav": 3156308.7
     },
     {
       "d": "2026-09-09",
-      "nav": 3222041.65
+      "nav": 3171552.18
     },
     {
       "d": "2026-09-10",
-      "nav": 3159905.92
+      "nav": 3110390.12
     },
     {
       "d": "2026-09-11",
-      "nav": 3102673.14
+      "nav": 3054054.19
     },
     {
       "d": "2026-09-14",
-      "nav": 3116890.62
+      "nav": 3068048.87
     },
     {
       "d": "2026-09-15",
-      "nav": 3068551.02
+      "nav": 3020466.76
     },
     {
       "d": "2026-09-16",
-      "nav": 3113838.4
+      "nav": 3065044.48
     },
     {
       "d": "2026-09-17",
-      "nav": 3115003.9
+      "nav": 3066191.72
     },
     {
       "d": "2026-09-18",
-      "nav": 3171515.79
+      "nav": 3121818.06
     },
     {
       "d": "2026-09-21",
-      "nav": 3228387.64
+      "nav": 3177798.73
     },
     {
       "d": "2026-09-22",
-      "nav": 3273510.44
+      "nav": 3222214.46
     },
     {
       "d": "2026-09-23",
-      "nav": 3234245.87
+      "nav": 3183565.16
     },
     {
       "d": "2026-09-24",
-      "nav": 3202659.16
+      "nav": 3152473.42
     },
     {
       "d": "2026-09-28",
-      "nav": 3156250.14
+      "nav": 3106791.63
     },
     {
       "d": "2026-09-29",
-      "nav": 3197804.62
+      "nav": 3147694.95
     },
     {
       "d": "2026-09-30",
-      "nav": 3205303.1
+      "nav": 3155075.92
     },
     {
       "d": "2026-10-08",
-      "nav": 3190558.55
+      "nav": 3142132.91
     },
     {
       "d": "2026-10-09",
-      "nav": 3225119.16
+      "nav": 3170557.08
     },
     {
       "d": "2026-10-12",
-      "nav": 3158655.14
+      "nav": 3107871.06
     },
     {
       "d": "2026-10-13",
-      "nav": 3177915.4
+      "nav": 3126821.66
     },
     {
       "d": "2026-10-14",
-      "nav": 3087633.93
+      "nav": 3037991.71
     },
     {
       "d": "2026-10-15",
-      "nav": 2992099.65
+      "nav": 2943993.41
     },
     {
       "d": "2026-10-16",
-      "nav": 3004825.72
+      "nav": 2956514.87
     },
     {
       "d": "2026-10-19",
-      "nav": 3038716.35
+      "nav": 2989860.61
     },
     {
       "d": "2026-10-20",
-      "nav": 3104657.36
+      "nav": 3054741.44
     },
     {
       "d": "2026-10-21",
-      "nav": 3107959.55
+      "nav": 3057990.54
     },
     {
       "d": "2026-10-22",
-      "nav": 3056783.43
+      "nav": 3007637.21
     },
     {
       "d": "2026-10-23",
-      "nav": 3190060.28
+      "nav": 3138771.27
     },
     {
       "d": "2026-10-26",
-      "nav": 3191506.22
+      "nav": 3140193.96
     },
     {
       "d": "2026-10-27",
-      "nav": 3119824.76
+      "nav": 3069664.98
     },
     {
       "d": "2026-10-28",
-      "nav": 3175083.43
+      "nav": 3124035.22
     },
     {
       "d": "2026-10-29",
-      "nav": 3073482.63
+      "nav": 3024067.93
     },
     {
       "d": "2026-10-30",
-      "nav": 2972506.93
+      "nav": 2924715.69
     },
     {
       "d": "2026-11-02",
-      "nav": 3040406.72
+      "nav": 2991523.8
     },
     {
       "d": "2026-11-03",
-      "nav": 2977209.08
+      "nav": 2929342.24
     },
     {
       "d": "2026-11-04",
-      "nav": 3119064.83
+      "nav": 3068917.27
     },
     {
       "d": "2026-11-05",
-      "nav": 3181889.13
+      "nav": 3130731.49
     },
     {
       "d": "2026-11-06",
-      "nav": 3103011.89
+      "nav": 3053122.42
     },
     {
       "d": "2026-11-09",
-      "nav": 3126666.9
+      "nav": 3076397.11
     },
     {
       "d": "2026-11-10",
-      "nav": 3203931.93
+      "nav": 3152419.89
     },
     {
       "d": "2026-11-11",
-      "nav": 3329107.84
+      "nav": 3275583.26
     },
     {
       "d": "2026-11-12",
-      "nav": 3289027.22
+      "nav": 3236147.05
     },
     {
       "d": "2026-11-13",
-      "nav": 3181823.76
+      "nav": 3130667.18
     },
     {
       "d": "2026-11-16",
-      "nav": 2974398.92
+      "nav": 2922760.04
     },
     {
       "d": "2026-11-17",
-      "nav": 2948832.38
+      "nav": 2897211.09
     },
     {
       "d": "2026-11-18",
-      "nav": 2987573.93
+      "nav": 2936624.11
     },
     {
       "d": "2026-11-19",
-      "nav": 2929951.97
+      "nav": 2879213.69
     },
     {
       "d": "2026-11-20",
-      "nav": 2764873.61
+      "nav": 2714090.68
     },
     {
       "d": "2026-11-23",
-      "nav": 2864018.66
+      "nav": 2809825.49
     },
     {
       "d": "2026-11-24",
-      "nav": 2889037.87
+      "nav": 2834371.28
     },
     {
       "d": "2026-11-25",
-      "nav": 2773343.51
+      "nav": 2720866.11
     },
     {
       "d": "2026-11-26",
-      "nav": 2738594.22
+      "nav": 2686774.34
     },
     {
       "d": "2026-11-27",
-      "nav": 3027427.72
+      "nav": 2970142.51
     },
     {
       "d": "2026-11-30",
-      "nav": 3149529.93
+      "nav": 3089934.3
     },
     {
       "d": "2026-12-01",
-      "nav": 3139155.44
+      "nav": 3079756.12
     },
     {
       "d": "2026-12-02",
-      "nav": 3178455.62
+      "nav": 3118312.66
     },
     {
       "d": "2026-12-03",
-      "nav": 3207958.79
+      "nav": 3147257.56
     },
     {
       "d": "2026-12-04",
-      "nav": 3070105.62
+      "nav": 3012012.86
     },
     {
       "d": "2026-12-07",
-      "nav": 3049916.98
+      "nav": 2992206.23
     },
     {
       "d": "2026-12-08",
-      "nav": 3173916.28
+      "nav": 3113859.2
     },
     {
       "d": "2026-12-09",
-      "nav": 3120251.04
+      "nav": 3061209.42
     },
     {
       "d": "2026-12-10",
-      "nav": 3177123.67
+      "nav": 3117005.91
     },
     {
       "d": "2026-12-11",
-      "nav": 3180288.64
+      "nav": 3120110.99
     },
     {
       "d": "2026-12-14",
-      "nav": 3207722.67
+      "nav": 3147025.91
     },
     {
       "d": "2026-12-15",
-      "nav": 3190900.74
+      "nav": 3130522.29
     },
     {
       "d": "2026-12-16",
-      "nav": 3173408.1
+      "nav": 3113360.65
     },
     {
       "d": "2026-12-17",
-      "nav": 3173372.13
+      "nav": 3113325.35
     },
     {
       "d": "2026-12-18",
-      "nav": 3156763.79
+      "nav": 3097031.28
     },
     {
       "d": "2026-12-21",
-      "nav": 3224499.02
+      "nav": 3158313.63
     },
     {
       "d": "2026-12-22",
-      "nav": 3168111.91
+      "nav": 3106731.92
     },
     {
       "d": "2026-12-23",
-      "nav": 3101481.45
+      "nav": 3043583.33
     },
     {
       "d": "2026-12-24",
-      "nav": 3105225.13
+      "nav": 3048032.07
+    },
+    {
+      "d": "2026-12-25",
+      "nav": 2952481.66
     }
   ],
   "benchmark": [
     {
-      "d": "2024-12-04",
-      "nav": 1498936.21
-    },
-    {
       "d": "2024-12-05",
-      "nav": 1518457.5
+      "nav": 1504634.13
     },
     {
       "d": "2024-12-06",
-      "nav": 1529913.9
+      "nav": 1515986.23
     },
     {
       "d": "2024-12-09",
-      "nav": 1518925.28
+      "nav": 1505097.65
     },
     {
       "d": "2024-12-10",
-      "nav": 1530584.87
+      "nav": 1516651.1
     },
     {
       "d": "2024-12-11",
-      "nav": 1547052.55
+      "nav": 1532968.86
     },
     {
       "d": "2024-12-12",
-      "nav": 1562157.99
+      "nav": 1547936.79
     },
     {
       "d": "2024-12-13",
-      "nav": 1537445.99
+      "nav": 1523449.75
     },
     {
       "d": "2024-12-16",
-      "nav": 1526241.93
+      "nav": 1512347.69
     },
     {
       "d": "2024-12-17",
-      "nav": 1471967.63
+      "nav": 1458567.48
     },
     {
       "d": "2024-12-18",
-      "nav": 1477077.63
+      "nav": 1463630.96
     },
     {
       "d": "2024-12-19",
-      "nav": 1480752.08
+      "nav": 1467271.96
     },
     {
       "d": "2024-12-20",
-      "nav": 1495712.19
+      "nav": 1482095.88
     },
     {
       "d": "2024-12-23",
-      "nav": 1435034.18
+      "nav": 1421970.26
     },
     {
       "d": "2024-12-24",
-      "nav": 1448640.47
+      "nav": 1435452.68
     },
     {
       "d": "2024-12-25",
-      "nav": 1417557.33
+      "nav": 1404652.51
     },
     {
       "d": "2024-12-26",
-      "nav": 1434130.2
+      "nav": 1421074.51
     },
     {
       "d": "2024-12-27",
-      "nav": 1443136.6
+      "nav": 1429998.92
     },
     {
       "d": "2024-12-30",
-      "nav": 1424258.04
+      "nav": 1411292.21
     },
     {
       "d": "2024-12-31",
-      "nav": 1392904.84
+      "nav": 1380224.45
     },
     {
       "d": "2025-01-02",
-      "nav": 1369004.38
+      "nav": 1356541.56
     },
     {
       "d": "2025-01-03",
-      "nav": 1323752.0
+      "nav": 1311701.14
     },
     {
       "d": "2025-01-06",
-      "nav": 1316942.28
+      "nav": 1304953.42
     },
     {
       "d": "2025-01-07",
-      "nav": 1346340.92
+      "nav": 1334084.42
     },
     {
       "d": "2025-01-08",
-      "nav": 1346938.53
+      "nav": 1334676.59
     },
     {
       "d": "2025-01-09",
-      "nav": 1353363.34
+      "nav": 1341042.92
     },
     {
       "d": "2025-01-10",
-      "nav": 1314489.15
+      "nav": 1302522.61
     },
     {
       "d": "2025-01-13",
-      "nav": 1314153.93
+      "nav": 1302190.45
     },
     {
       "d": "2025-01-14",
-      "nav": 1380699.39
+      "nav": 1368130.1
     },
     {
       "d": "2025-01-15",
-      "nav": 1375459.91
+      "nav": 1362938.32
     },
     {
       "d": "2025-01-16",
-      "nav": 1384887.92
+      "nav": 1372280.51
     },
     {
       "d": "2025-01-17",
-      "nav": 1385026.23
+      "nav": 1372417.56
     },
     {
       "d": "2025-01-20",
-      "nav": 1396746.22
+      "nav": 1384030.85
     },
     {
       "d": "2025-01-21",
-      "nav": 1394874.43
+      "nav": 1382176.11
     },
     {
       "d": "2025-01-22",
-      "nav": 1377845.5
+      "nav": 1365302.2
     },
     {
       "d": "2025-01-23",
-      "nav": 1375742.31
+      "nav": 1363218.15
     },
     {
       "d": "2025-01-24",
-      "nav": 1391518.09
+      "nav": 1378850.32
     },
     {
       "d": "2025-01-27",
-      "nav": 1375550.65
+      "nav": 1363028.24
     },
     {
       "d": "2025-02-05",
-      "nav": 1389036.27
+      "nav": 1376391.09
     },
     {
       "d": "2025-02-06",
-      "nav": 1424090.99
+      "nav": 1411126.69
     },
     {
       "d": "2025-02-07",
-      "nav": 1447253.77
+      "nav": 1434078.61
     },
     {
       "d": "2025-02-10",
-      "nav": 1476172.16
+      "nav": 1462733.74
     },
     {
       "d": "2025-02-11",
-      "nav": 1475717.36
+      "nav": 1462283.07
     },
     {
       "d": "2025-02-12",
-      "nav": 1491874.35
+      "nav": 1478292.98
     },
     {
       "d": "2025-02-13",
-      "nav": 1475171.7
+      "nav": 1461742.39
     },
     {
       "d": "2025-02-14",
-      "nav": 1479477.38
+      "nav": 1466008.86
     },
     {
       "d": "2025-02-17",
-      "nav": 1499356.27
+      "nav": 1485706.78
     },
     {
       "d": "2025-02-18",
-      "nav": 1462832.16
+      "nav": 1449515.17
     },
     {
       "d": "2025-02-19",
-      "nav": 1496433.74
+      "nav": 1482810.87
     },
     {
       "d": "2025-02-20",
-      "nav": 1512029.77
+      "nav": 1498264.91
     },
     {
       "d": "2025-02-21",
-      "nav": 1527100.27
+      "nav": 1513198.22
     },
     {
       "d": "2025-02-24",
-      "nav": 1531355.4
+      "nav": 1517414.62
     },
     {
       "d": "2025-02-25",
-      "nav": 1524323.23
+      "nav": 1510446.46
     },
     {
       "d": "2025-02-26",
-      "nav": 1547007.37
+      "nav": 1532924.09
     },
     {
       "d": "2025-02-27",
-      "nav": 1548322.08
+      "nav": 1534226.84
     },
     {
       "d": "2025-02-28",
-      "nav": 1501144.04
+      "nav": 1487478.29
     },
     {
       "d": "2025-03-03",
-      "nav": 1513290.61
+      "nav": 1499514.28
     },
     {
       "d": "2025-03-04",
-      "nav": 1536584.18
+      "nav": 1522595.79
     },
     {
       "d": "2025-03-05",
-      "nav": 1543203.21
+      "nav": 1529154.57
     },
     {
       "d": "2025-03-06",
-      "nav": 1566333.4
+      "nav": 1552074.19
     },
     {
       "d": "2025-03-07",
-      "nav": 1560939.2
+      "nav": 1546729.1
     },
     {
       "d": "2025-03-10",
-      "nav": 1572542.34
+      "nav": 1558226.6
     },
     {
       "d": "2025-03-11",
-      "nav": 1579736.38
+      "nav": 1565355.15
     },
     {
       "d": "2025-03-12",
-      "nav": 1587425.58
+      "nav": 1572974.36
     },
     {
       "d": "2025-03-13",
-      "nav": 1571638.61
+      "nav": 1557331.1
     },
     {
       "d": "2025-03-14",
-      "nav": 1601271.53
+      "nav": 1586694.25
     },
     {
       "d": "2025-03-17",
-      "nav": 1612940.59
+      "nav": 1598257.09
     },
     {
       "d": "2025-03-18",
-      "nav": 1622033.87
+      "nav": 1607267.58
     },
     {
       "d": "2025-03-19",
-      "nav": 1605202.39
+      "nav": 1590589.33
     },
     {
       "d": "2025-03-20",
-      "nav": 1597739.71
+      "nav": 1583194.59
     },
     {
       "d": "2025-03-21",
-      "nav": 1568218.96
+      "nav": 1553942.59
     },
     {
       "d": "2025-03-24",
-      "nav": 1548019.86
+      "nav": 1533927.37
     },
     {
       "d": "2025-03-25",
-      "nav": 1547696.12
+      "nav": 1533606.57
     },
     {
       "d": "2025-03-26",
-      "nav": 1560339.8
+      "nav": 1546135.15
     },
     {
       "d": "2025-03-27",
-      "nav": 1553749.45
+      "nav": 1539604.79
     },
     {
       "d": "2025-03-28",
-      "nav": 1529654.99
+      "nav": 1515729.69
     },
     {
       "d": "2025-03-31",
-      "nav": 1509915.02
+      "nav": 1496169.42
     },
     {
       "d": "2025-04-01",
-      "nav": 1527672.02
+      "nav": 1513764.77
     },
     {
       "d": "2025-04-02",
-      "nav": 1530743.83
+      "nav": 1516808.61
     },
     {
       "d": "2025-04-03",
-      "nav": 1523254.9
+      "nav": 1509387.86
     },
     {
       "d": "2025-04-07",
-      "nav": 1335016.29
+      "nav": 1322862.88
     },
     {
       "d": "2025-04-08",
-      "nav": 1350042.9
+      "nav": 1337752.7
     },
     {
       "d": "2025-04-09",
-      "nav": 1392541.72
+      "nav": 1379864.63
     },
     {
       "d": "2025-04-10",
-      "nav": 1433473.38
+      "nav": 1420423.67
     },
     {
       "d": "2025-04-11",
-      "nav": 1445219.29
+      "nav": 1432062.64
     },
     {
       "d": "2025-04-14",
-      "nav": 1472847.95
+      "nav": 1459439.79
     },
     {
       "d": "2025-04-15",
-      "nav": 1472746.33
+      "nav": 1459339.1
     },
     {
       "d": "2025-04-16",
-      "nav": 1451461.56
+      "nav": 1438248.09
     },
     {
       "d": "2025-04-17",
-      "nav": 1461955.74
+      "nav": 1448646.73
     },
     {
       "d": "2025-04-18",
-      "nav": 1460899.58
+      "nav": 1447600.19
     },
     {
       "d": "2025-04-21",
-      "nav": 1486410.92
+      "nav": 1472879.28
     },
     {
       "d": "2025-04-22",
-      "nav": 1487103.79
+      "nav": 1473565.85
     },
     {
       "d": "2025-04-23",
-      "nav": 1496342.07
+      "nav": 1482720.03
     },
     {
       "d": "2025-04-24",
-      "nav": 1480995.53
+      "nav": 1467513.19
     },
     {
       "d": "2025-04-25",
-      "nav": 1482825.17
+      "nav": 1469326.18
     },
     {
       "d": "2025-04-28",
-      "nav": 1460154.54
+      "nav": 1446861.93
     },
     {
       "d": "2025-04-29",
-      "nav": 1471830.98
+      "nav": 1458432.08
     },
     {
       "d": "2025-04-30",
-      "nav": 1487563.34
+      "nav": 1474021.21
     },
     {
       "d": "2025-05-06",
-      "nav": 1530513.76
+      "nav": 1516580.63
     },
     {
       "d": "2025-05-07",
-      "nav": 1542211.92
+      "nav": 1528172.3
     },
     {
       "d": "2025-05-08",
-      "nav": 1558554.19
+      "nav": 1544365.79
     },
     {
       "d": "2025-05-09",
-      "nav": 1542925.29
+      "nav": 1528879.18
     },
     {
       "d": "2025-05-12",
-      "nav": 1565277.2
+      "nav": 1551027.6
     },
     {
       "d": "2025-05-13",
-      "nav": 1561068.46
+      "nav": 1546857.18
     },
     {
       "d": "2025-05-14",
-      "nav": 1565512.11
+      "nav": 1551260.37
     },
     {
       "d": "2025-05-15",
-      "nav": 1553807.25
+      "nav": 1539662.07
     },
     {
       "d": "2025-05-16",
-      "nav": 1560803.87
+      "nav": 1546594.99
     },
     {
       "d": "2025-05-19",
-      "nav": 1574970.77
+      "nav": 1560632.92
     },
     {
       "d": "2025-05-20",
-      "nav": 1592752.7
+      "nav": 1578252.98
     },
     {
       "d": "2025-05-21",
-      "nav": 1584210.52
+      "nav": 1569788.56
     },
     {
       "d": "2025-05-22",
-      "nav": 1560089.02
+      "nav": 1545886.65
     },
     {
       "d": "2025-05-23",
-      "nav": 1542619.21
+      "nav": 1528575.88
     },
     {
       "d": "2025-05-26",
-      "nav": 1558885.59
+      "nav": 1544694.18
     },
     {
       "d": "2025-05-27",
-      "nav": 1560659.34
+      "nav": 1546451.78
     },
     {
       "d": "2025-05-28",
-      "nav": 1552973.71
+      "nav": 1538836.12
     },
     {
       "d": "2025-05-29",
-      "nav": 1578745.65
+      "nav": 1564373.44
     },
     {
       "d": "2025-05-30",
-      "nav": 1556211.21
+      "nav": 1542044.14
     },
     {
       "d": "2025-06-03",
-      "nav": 1569256.36
+      "nav": 1554970.54
     },
     {
       "d": "2025-06-04",
-      "nav": 1583823.95
+      "nav": 1569405.52
     },
     {
       "d": "2025-06-05",
-      "nav": 1587592.64
+      "nav": 1573139.89
     },
     {
       "d": "2025-06-06",
-      "nav": 1586618.82
+      "nav": 1572174.94
     },
     {
       "d": "2025-06-09",
-      "nav": 1605744.98
+      "nav": 1591126.99
     },
     {
       "d": "2025-06-10",
-      "nav": 1593378.51
+      "nav": 1578873.1
     },
     {
       "d": "2025-06-11",
-      "nav": 1602752.18
+      "nav": 1588161.43
     },
     {
       "d": "2025-06-12",
-      "nav": 1606011.02
+      "nav": 1591390.6
     },
     {
       "d": "2025-06-13",
-      "nav": 1576201.61
+      "nav": 1561852.56
     },
     {
       "d": "2025-06-16",
-      "nav": 1589968.89
+      "nav": 1575494.51
     },
     {
       "d": "2025-06-17",
-      "nav": 1587070.23
+      "nav": 1572622.24
     },
     {
       "d": "2025-06-18",
-      "nav": 1580575.64
+      "nav": 1566186.77
     },
     {
       "d": "2025-06-19",
-      "nav": 1551163.31
+      "nav": 1537042.2
     },
     {
       "d": "2025-06-20",
-      "nav": 1539032.86
+      "nav": 1525022.18
     },
     {
       "d": "2025-06-23",
-      "nav": 1563782.23
+      "nav": 1549546.25
     },
     {
       "d": "2025-06-24",
-      "nav": 1594858.85
+      "nav": 1580339.95
     },
     {
       "d": "2025-06-25",
-      "nav": 1610287.24
+      "nav": 1595627.89
     },
     {
       "d": "2025-06-26",
-      "nav": 1606587.85
+      "nav": 1591962.18
     },
     {
       "d": "2025-06-27",
-      "nav": 1614029.83
+      "nav": 1599336.41
     },
     {
       "d": "2025-06-30",
-      "nav": 1634320.66
+      "nav": 1619442.52
     },
     {
       "d": "2025-07-01",
-      "nav": 1639721.77
+      "nav": 1624794.46
     },
     {
       "d": "2025-07-02",
-      "nav": 1632144.35
+      "nav": 1617286.02
     },
     {
       "d": "2025-07-03",
-      "nav": 1640868.29
+      "nav": 1625930.55
     },
     {
       "d": "2025-07-04",
-      "nav": 1625225.67
+      "nav": 1610430.33
     },
     {
       "d": "2025-07-07",
-      "nav": 1633884.36
+      "nav": 1619010.2
     },
     {
       "d": "2025-07-08",
-      "nav": 1653036.96
+      "nav": 1637988.44
     },
     {
       "d": "2025-07-09",
-      "nav": 1649030.11
+      "nav": 1634018.06
     },
     {
       "d": "2025-07-10",
-      "nav": 1653365.26
+      "nav": 1638313.75
     },
     {
       "d": "2025-07-11",
-      "nav": 1659818.01
+      "nav": 1644707.75
     },
     {
       "d": "2025-07-14",
-      "nav": 1668344.78
+      "nav": 1653156.9
     },
     {
       "d": "2025-07-15",
-      "nav": 1654994.03
+      "nav": 1639927.69
     },
     {
       "d": "2025-07-16",
-      "nav": 1663640.69
+      "nav": 1648495.63
     },
     {
       "d": "2025-07-17",
-      "nav": 1677665.89
+      "nav": 1662393.15
     },
     {
       "d": "2025-07-18",
-      "nav": 1680840.14
+      "nav": 1665538.51
     },
     {
       "d": "2025-07-21",
-      "nav": 1703969.0
+      "nav": 1688456.82
     },
     {
       "d": "2025-07-22",
-      "nav": 1711703.38
+      "nav": 1696120.78
     },
     {
       "d": "2025-07-23",
-      "nav": 1698992.51
+      "nav": 1683525.63
     },
     {
       "d": "2025-07-24",
-      "nav": 1720562.97
+      "nav": 1704899.72
     },
     {
       "d": "2025-07-25",
-      "nav": 1722716.09
+      "nav": 1707033.24
     },
     {
       "d": "2025-07-28",
-      "nav": 1730365.65
+      "nav": 1714613.16
     },
     {
       "d": "2025-07-29",
-      "nav": 1734260.32
+      "nav": 1718472.38
     },
     {
       "d": "2025-07-30",
-      "nav": 1725569.87
+      "nav": 1709861.04
     },
     {
       "d": "2025-07-31",
-      "nav": 1706939.56
+      "nav": 1691400.33
     },
     {
       "d": "2025-08-01",
-      "nav": 1715005.22
+      "nav": 1699392.56
     },
     {
       "d": "2025-08-04",
-      "nav": 1734133.75
+      "nav": 1718346.96
     },
     {
       "d": "2025-08-05",
-      "nav": 1748513.86
+      "nav": 1732596.15
     },
     {
       "d": "2025-08-06",
-      "nav": 1763244.08
+      "nav": 1747192.28
     },
     {
       "d": "2025-08-07",
-      "nav": 1764305.74
+      "nav": 1748244.27
     },
     {
       "d": "2025-08-08",
-      "nav": 1762820.74
+      "nav": 1746772.79
     },
     {
       "d": "2025-08-11",
-      "nav": 1787210.58
+      "nav": 1770940.6
     },
     {
       "d": "2025-08-12",
-      "nav": 1786496.66
+      "nav": 1770233.17
     },
     {
       "d": "2025-08-13",
-      "nav": 1797644.4
+      "nav": 1781279.44
     },
     {
       "d": "2025-08-14",
-      "nav": 1764926.54
+      "nav": 1748859.43
     },
     {
       "d": "2025-08-15",
-      "nav": 1798123.98
+      "nav": 1781754.65
     },
     {
       "d": "2025-08-18",
-      "nav": 1831275.34
+      "nav": 1814604.22
     },
     {
       "d": "2025-08-19",
-      "nav": 1841770.07
+      "nav": 1825003.4
     },
     {
       "d": "2025-08-20",
-      "nav": 1856046.32
+      "nav": 1839149.69
     },
     {
       "d": "2025-08-21",
-      "nav": 1849730.82
+      "nav": 1832891.68
     },
     {
       "d": "2025-08-22",
-      "nav": 1860959.24
+      "nav": 1844017.88
     },
     {
       "d": "2025-08-25",
-      "nav": 1879446.15
+      "nav": 1862336.49
     },
     {
       "d": "2025-08-26",
-      "nav": 1883198.48
+      "nav": 1866054.66
     },
     {
       "d": "2025-08-27",
-      "nav": 1838765.83
+      "nav": 1822026.52
     },
     {
       "d": "2025-08-28",
-      "nav": 1850689.77
+      "nav": 1833841.9
     },
     {
       "d": "2025-08-29",
-      "nav": 1847734.26
+      "nav": 1830913.3
     },
     {
       "d": "2025-09-01",
-      "nav": 1865329.43
+      "nav": 1848348.28
     },
     {
       "d": "2025-09-02",
-      "nav": 1840819.67
+      "nav": 1824061.65
     },
     {
       "d": "2025-09-03",
-      "nav": 1806121.07
+      "nav": 1789678.94
     },
     {
       "d": "2025-09-04",
-      "nav": 1794806.34
+      "nav": 1778467.21
     },
     {
       "d": "2025-09-05",
-      "nav": 1839878.48
+      "nav": 1823129.03
     },
     {
       "d": "2025-09-08",
-      "nav": 1861947.68
+      "nav": 1844997.32
     },
     {
       "d": "2025-09-09",
-      "nav": 1842097.16
+      "nav": 1825327.51
     },
     {
       "d": "2025-09-10",
-      "nav": 1843477.33
+      "nav": 1826695.12
     },
     {
       "d": "2025-09-11",
-      "nav": 1870681.73
+      "nav": 1853651.86
     },
     {
       "d": "2025-09-12",
-      "nav": 1868665.79
+      "nav": 1851654.28
     },
     {
       "d": "2025-09-15",
-      "nav": 1867196.88
+      "nav": 1850198.74
     },
     {
       "d": "2025-09-16",
-      "nav": 1886014.6
+      "nav": 1868845.15
     },
     {
       "d": "2025-09-17",
-      "nav": 1893183.16
+      "nav": 1875948.45
     },
     {
       "d": "2025-09-18",
-      "nav": 1868995.96
+      "nav": 1851981.44
     },
     {
       "d": "2025-09-19",
-      "nav": 1858194.86
+      "nav": 1841278.67
     },
     {
       "d": "2025-09-22",
-      "nav": 1857980.67
+      "nav": 1841066.43
     },
     {
       "d": "2025-09-23",
-      "nav": 1832049.4
+      "nav": 1815371.22
     },
     {
       "d": "2025-09-24",
-      "nav": 1860741.47
+      "nav": 1843802.1
     },
     {
       "d": "2025-09-25",
-      "nav": 1848983.97
+      "nav": 1832151.63
     },
     {
       "d": "2025-09-26",
-      "nav": 1833167.39
+      "nav": 1816479.04
     },
     {
       "d": "2025-09-29",
-      "nav": 1849211.09
+      "nav": 1832376.68
     },
     {
       "d": "2025-09-30",
-      "nav": 1856022.75
+      "nav": 1839126.33
     },
     {
       "d": "2025-10-09",
-      "nav": 1869711.47
+      "nav": 1852690.44
     },
     {
       "d": "2025-10-10",
-      "nav": 1863590.16
+      "nav": 1846624.85
     },
     {
       "d": "2025-10-13",
-      "nav": 1857568.36
+      "nav": 1840657.87
     },
     {
       "d": "2025-10-14",
-      "nav": 1837471.55
+      "nav": 1820744.01
     },
     {
       "d": "2025-10-15",
-      "nav": 1863211.34
+      "nav": 1846249.48
     },
     {
       "d": "2025-10-16",
-      "nav": 1844556.12
+      "nav": 1827764.09
     },
     {
       "d": "2025-10-17",
-      "nav": 1802711.77
+      "nav": 1786300.68
     },
     {
       "d": "2025-10-20",
-      "nav": 1825033.05
+      "nav": 1808418.75
     },
     {
       "d": "2025-10-21",
-      "nav": 1856276.02
+      "nav": 1839377.3
     },
     {
       "d": "2025-10-22",
-      "nav": 1854020.84
+      "nav": 1837142.65
     },
     {
       "d": "2025-10-23",
-      "nav": 1856876.58
+      "nav": 1839972.39
     },
     {
       "d": "2025-10-24",
-      "nav": 1868865.56
+      "nav": 1851852.22
     },
     {
       "d": "2025-10-27",
-      "nav": 1882919.36
+      "nav": 1865778.08
     },
     {
       "d": "2025-10-28",
-      "nav": 1883529.07
+      "nav": 1866382.24
     },
     {
       "d": "2025-10-29",
-      "nav": 1893992.41
+      "nav": 1876750.34
     },
     {
       "d": "2025-10-30",
-      "nav": 1873205.08
+      "nav": 1856152.25
     },
     {
       "d": "2025-10-31",
-      "nav": 1889419.25
+      "nav": 1872218.8
     },
     {
       "d": "2025-11-03",
-      "nav": 1903378.29
+      "nav": 1886050.77
     },
     {
       "d": "2025-11-04",
-      "nav": 1889109.18
+      "nav": 1871911.56
     },
     {
       "d": "2025-11-05",
-      "nav": 1902277.65
+      "nav": 1884960.15
     },
     {
       "d": "2025-11-06",
-      "nav": 1910113.75
+      "nav": 1892724.91
     },
     {
       "d": "2025-11-07",
-      "nav": 1907010.36
+      "nav": 1889649.77
     },
     {
       "d": "2025-11-10",
-      "nav": 1919605.85
+      "nav": 1902130.6
     },
     {
       "d": "2025-11-11",
-      "nav": 1924283.37
+      "nav": 1906765.53
     },
     {
       "d": "2025-11-12",
-      "nav": 1915495.57
+      "nav": 1898057.74
     },
     {
       "d": "2025-11-13",
-      "nav": 1936981.7
+      "nav": 1919348.27
     },
     {
       "d": "2025-11-14",
-      "nav": 1928625.02
+      "nav": 1911067.66
     },
     {
       "d": "2025-11-17",
-      "nav": 1932191.83
+      "nav": 1914602.0
     },
     {
       "d": "2025-11-18",
-      "nav": 1910201.89
+      "nav": 1892812.25
     },
     {
       "d": "2025-11-19",
-      "nav": 1887581.04
+      "nav": 1870397.33
     },
     {
       "d": "2025-11-20",
-      "nav": 1873162.04
+      "nav": 1856109.6
     },
     {
       "d": "2025-11-21",
-      "nav": 1803112.56
+      "nav": 1786697.81
     },
     {
       "d": "2025-11-24",
-      "nav": 1829221.85
+      "nav": 1812569.42
     },
     {
       "d": "2025-11-25",
-      "nav": 1853685.09
+      "nav": 1836809.95
     },
     {
       "d": "2025-11-26",
-      "nav": 1847120.62
+      "nav": 1830305.24
     },
     {
       "d": "2025-11-27",
-      "nav": 1851702.79
+      "nav": 1834845.7
     },
     {
       "d": "2025-11-28",
-      "nav": 1872900.88
+      "nav": 1855850.81
     },
     {
       "d": "2025-12-01",
-      "nav": 1886273.96
+      "nav": 1869102.15
     },
     {
       "d": "2025-12-02",
-      "nav": 1875820.21
+      "nav": 1858743.56
     },
     {
       "d": "2025-12-03",
-      "nav": 1860907.77
+      "nav": 1843966.88
     },
     {
       "d": "2025-12-04",
-      "nav": 1845888.49
+      "nav": 1829084.33
     },
     {
       "d": "2025-12-05",
-      "nav": 1871702.24
+      "nav": 1854663.08
     },
     {
       "d": "2025-12-08",
-      "nav": 1888712.9
+      "nav": 1871518.89
     },
     {
       "d": "2025-12-09",
-      "nav": 1874975.05
+      "nav": 1857906.1
     },
     {
       "d": "2025-12-10",
-      "nav": 1875908.93
+      "nav": 1858831.48
     },
     {
       "d": "2025-12-11",
-      "nav": 1850198.97
+      "nav": 1833355.57
     },
     {
       "d": "2025-12-12",
-      "nav": 1855340.42
+      "nav": 1838450.22
     },
     {
       "d": "2025-12-15",
-      "nav": 1851619.76
+      "nav": 1834763.42
     },
     {
       "d": "2025-12-16",
-      "nav": 1824319.61
+      "nav": 1807711.8
     },
     {
       "d": "2025-12-17",
-      "nav": 1837661.48
+      "nav": 1820932.22
     },
     {
       "d": "2025-12-18",
-      "nav": 1842015.25
+      "nav": 1825246.35
     },
     {
       "d": "2025-12-19",
-      "nav": 1868115.27
+      "nav": 1851108.77
     },
     {
       "d": "2025-12-22",
-      "nav": 1879926.48
+      "nav": 1862812.46
     },
     {
       "d": "2025-12-23",
-      "nav": 1868711.01
+      "nav": 1851699.09
     },
     {
       "d": "2025-12-24",
-      "nav": 1890869.37
+      "nav": 1873655.73
     },
     {
       "d": "2025-12-25",
-      "nav": 1909131.81
+      "nav": 1891751.91
     },
     {
       "d": "2025-12-26",
-      "nav": 1908633.69
+      "nav": 1891258.32
     },
     {
       "d": "2025-12-29",
-      "nav": 1904295.99
+      "nav": 1886960.11
     },
     {
       "d": "2025-12-30",
-      "nav": 1899418.41
+      "nav": 1882126.94
     },
     {
       "d": "2025-12-31",
-      "nav": 1901675.71
+      "nav": 1884363.69
     },
     {
       "d": "2026-01-05",
-      "nav": 1933136.94
+      "nav": 1915538.51
     },
     {
       "d": "2026-01-06",
-      "nav": 1958604.0
+      "nav": 1940773.73
     },
     {
       "d": "2026-01-07",
-      "nav": 1963029.12
+      "nav": 1945158.56
     },
     {
       "d": "2026-01-08",
-      "nav": 1983752.72
+      "nav": 1965693.5
     },
     {
       "d": "2026-01-09",
-      "nav": 2010360.28
+      "nav": 1992058.84
     },
     {
       "d": "2026-01-12",
-      "nav": 2054953.91
+      "nav": 2036246.51
     },
     {
       "d": "2026-01-13",
-      "nav": 2031790.91
+      "nav": 2013294.37
     },
     {
       "d": "2026-01-14",
-      "nav": 2045972.41
+      "nav": 2027346.77
     },
     {
       "d": "2026-01-15",
-      "nav": 2036494.43
+      "nav": 2017955.08
     },
     {
       "d": "2026-01-16",
-      "nav": 2035398.92
+      "nav": 2016869.54
     },
     {
       "d": "2026-01-19",
-      "nav": 2054459.23
+      "nav": 2035756.33
     },
     {
       "d": "2026-01-20",
-      "nav": 2045396.83
+      "nav": 2026776.43
     },
     {
       "d": "2026-01-21",
-      "nav": 2060384.07
+      "nav": 2041627.24
     },
     {
       "d": "2026-01-22",
-      "nav": 2078317.45
+      "nav": 2059397.36
     },
     {
       "d": "2026-01-23",
-      "nav": 2109227.78
+      "nav": 2090026.29
     },
     {
       "d": "2026-01-26",
-      "nav": 2085616.52
+      "nav": 2066629.98
     },
     {
       "d": "2026-01-27",
-      "nav": 2082104.42
+      "nav": 2063149.85
     },
     {
       "d": "2026-01-28",
-      "nav": 2071212.64
+      "nav": 2052357.23
     },
     {
       "d": "2026-01-29",
-      "nav": 2056260.18
+      "nav": 2037540.88
     },
     {
       "d": "2026-01-30",
-      "nav": 2050034.87
+      "nav": 2031372.25
     },
     {
       "d": "2026-02-02",
-      "nav": 2001556.19
+      "nav": 1983334.9
     },
     {
       "d": "2026-02-03",
-      "nav": 2046451.91
+      "nav": 2027821.91
     },
     {
       "d": "2026-02-04",
-      "nav": 2055845.54
+      "nav": 2037130.03
     },
     {
       "d": "2026-02-05",
-      "nav": 2038133.37
+      "nav": 2019579.09
     },
     {
       "d": "2026-02-06",
-      "nav": 2042650.57
+      "nav": 2024055.17
     },
     {
       "d": "2026-02-09",
-      "nav": 2077935.84
+      "nav": 2059019.22
     },
     {
       "d": "2026-02-10",
-      "nav": 2077840.47
+      "nav": 2058924.72
     },
     {
       "d": "2026-02-11",
-      "nav": 2073908.66
+      "nav": 2055028.71
     },
     {
       "d": "2026-02-12",
-      "nav": 2072921.15
+      "nav": 2054050.18
     },
     {
       "d": "2026-02-13",
-      "nav": 2059222.01
+      "nav": 2040475.76
     },
     {
       "d": "2026-02-24",
-      "nav": 2085965.39
+      "nav": 2066975.68
     },
     {
       "d": "2026-02-25",
-      "nav": 2107666.3
+      "nav": 2088479.03
     },
     {
       "d": "2026-02-26",
-      "nav": 2114168.22
+      "nav": 2094921.76
     },
     {
       "d": "2026-02-27",
-      "nav": 2128840.93
+      "nav": 2109460.9
     },
     {
       "d": "2026-03-02",
-      "nav": 2093243.67
+      "nav": 2074187.7
     },
     {
       "d": "2026-03-03",
-      "nav": 2026931.24
+      "nav": 2008478.94
     },
     {
       "d": "2026-03-04",
-      "nav": 2016316.47
+      "nav": 1997960.81
     },
     {
       "d": "2026-03-05",
-      "nav": 2040373.86
+      "nav": 2021799.19
     },
     {
       "d": "2026-03-06",
-      "nav": 2071636.04
+      "nav": 2052776.78
     },
     {
       "d": "2026-03-09",
-      "nav": 2055833.27
+      "nav": 2037117.86
     },
     {
       "d": "2026-03-10",
-      "nav": 2092045.94
+      "nav": 2073000.87
     },
     {
       "d": "2026-03-11",
-      "nav": 2091140.95
+      "nav": 2072104.12
     },
     {
       "d": "2026-03-12",
-      "nav": 2075865.21
+      "nav": 2056967.44
     },
     {
       "d": "2026-03-13",
-      "nav": 2057612.63
+      "nav": 2038881.03
     },
     {
       "d": "2026-03-16",
-      "nav": 2060081.43
+      "nav": 2041327.35
     },
     {
       "d": "2026-03-17",
-      "nav": 2022269.21
+      "nav": 2003859.36
     },
     {
       "d": "2026-03-18",
-      "nav": 2042367.27
+      "nav": 2023774.45
     },
     {
       "d": "2026-03-19",
-      "nav": 1992724.96
+      "nav": 1974584.07
     },
     {
       "d": "2026-03-20",
-      "nav": 1947630.18
+      "nav": 1929899.81
     },
     {
       "d": "2026-03-23",
-      "nav": 1847516.28
+      "nav": 1830697.3
     },
     {
       "d": "2026-03-24",
-      "nav": 1909830.57
+      "nav": 1892444.31
     },
     {
       "d": "2026-03-25",
-      "nav": 1946811.05
+      "nav": 1929088.14
     },
     {
       "d": "2026-03-26",
-      "nav": 1917941.14
+      "nav": 1900481.04
     },
     {
       "d": "2026-03-27",
-      "nav": 1944789.82
+      "nav": 1927085.31
     },
     {
       "d": "2026-03-30",
-      "nav": 1949763.82
+      "nav": 1932014.02
     },
     {
       "d": "2026-03-31",
-      "nav": 1921562.98
+      "nav": 1904069.91
     },
     {
       "d": "2026-04-01",
-      "nav": 1953491.81
+      "nav": 1935708.08
     },
     {
       "d": "2026-04-02",
-      "nav": 1924329.37
+      "nav": 1906811.12
     },
     {
       "d": "2026-04-03",
-      "nav": 1883321.06
+      "nav": 1866176.13
     },
     {
       "d": "2026-04-07",
-      "nav": 1908129.47
+      "nav": 1890758.7
     },
     {
       "d": "2026-04-08",
-      "nav": 1982442.18
+      "nav": 1964394.9
     },
     {
       "d": "2026-04-09",
-      "nav": 1960138.17
+      "nav": 1942293.93
     },
     {
       "d": "2026-04-10",
-      "nav": 1978287.53
+      "nav": 1960278.07
     },
     {
       "d": "2026-04-13",
-      "nav": 1981232.08
+      "nav": 1963195.81
     },
     {
       "d": "2026-04-14",
-      "nav": 2000528.41
+      "nav": 1982316.48
     },
     {
       "d": "2026-04-15",
-      "nav": 1993690.33
+      "nav": 1975540.65
     },
     {
       "d": "2026-04-16",
-      "nav": 2021877.36
+      "nav": 2003471.07
     },
     {
       "d": "2026-04-17",
-      "nav": 2029306.13
+      "nav": 2010832.21
     },
     {
       "d": "2026-04-20",
-      "nav": 2044702.24
+      "nav": 2026088.16
     },
     {
       "d": "2026-04-21",
-      "nav": 2038643.05
+      "nav": 2020084.13
     },
     {
       "d": "2026-04-22",
-      "nav": 2049669.0
+      "nav": 2031009.71
     },
     {
       "d": "2026-04-23",
-      "nav": 2024841.21
+      "nav": 2006407.95
     },
     {
       "d": "2026-04-24",
-      "nav": 2014540.75
+      "nav": 1996201.26
     },
     {
       "d": "2026-04-27",
-      "nav": 2029023.57
+      "nav": 2010552.22
     },
     {
       "d": "2026-04-28",
-      "nav": 2007493.15
+      "nav": 1989217.81
     },
     {
       "d": "2026-04-29",
-      "nav": 2032652.5
+      "nav": 2014148.12
     },
     {
       "d": "2026-04-30",
-      "nav": 2040921.6
+      "nav": 2022341.94
     },
     {
       "d": "2026-05-06",
-      "nav": 2071330.85
+      "nav": 2052474.36
     },
     {
       "d": "2026-05-07",
-      "nav": 2095517.18
+      "nav": 2076440.51
     },
     {
       "d": "2026-05-08",
-      "nav": 2115761.82
+      "nav": 2096500.85
     },
     {
       "d": "2026-05-11",
-      "nav": 2135333.11
+      "nav": 2115893.97
     },
     {
       "d": "2026-05-12",
-      "nav": 2116344.39
+      "nav": 2097078.12
     },
     {
       "d": "2026-05-13",
-      "nav": 2134948.06
+      "nav": 2115512.43
     },
     {
       "d": "2026-05-14",
-      "nav": 2097058.07
+      "nav": 2077967.38
     },
     {
       "d": "2026-05-15",
-      "nav": 2085400.29
+      "nav": 2066415.72
     },
     {
       "d": "2026-05-18",
-      "nav": 2084831.23
+      "nav": 2065851.84
     },
     {
       "d": "2026-05-19",
-      "nav": 2104427.69
+      "nav": 2085269.9
     },
     {
       "d": "2026-05-20",
-      "nav": 2089538.95
+      "nav": 2070516.71
     },
     {
       "d": "2026-05-21",
-      "nav": 2028304.41
+      "nav": 2009839.62
     },
     {
       "d": "2026-05-22",
-      "nav": 2060551.39
+      "nav": 2041793.04
     },
     {
       "d": "2026-05-25",
-      "nav": 2058958.55
+      "nav": 2040214.69
     },
     {
       "d": "2026-05-26",
-      "nav": 2029714.45
+      "nav": 2011236.82
     },
     {
       "d": "2026-05-27",
-      "nav": 1988354.19
+      "nav": 1970253.08
     },
     {
       "d": "2026-05-28",
-      "nav": 2000823.52
+      "nav": 1982608.9
     },
     {
       "d": "2026-05-29",
-      "nav": 1954113.52
+      "nav": 1936324.13
     },
     {
       "d": "2026-06-01",
-      "nav": 1973279.97
+      "nav": 1955316.09
     },
     {
       "d": "2026-06-02",
-      "nav": 1957910.67
+      "nav": 1940086.71
     },
     {
       "d": "2026-06-03",
-      "nav": 1947914.81
+      "nav": 1930181.85
     },
     {
       "d": "2026-06-04",
-      "nav": 1926474.86
+      "nav": 1908937.08
     },
     {
       "d": "2026-06-05",
-      "nav": 1933997.11
+      "nav": 1916390.85
     },
     {
       "d": "2026-06-08",
-      "nav": 1882432.21
+      "nav": 1865295.38
     },
     {
       "d": "2026-06-09",
-      "nav": 1904088.85
+      "nav": 1886754.86
     },
     {
       "d": "2026-06-10",
-      "nav": 1877363.53
+      "nav": 1860272.84
     },
     {
       "d": "2026-06-11",
-      "nav": 1853977.55
+      "nav": 1837099.75
     },
     {
       "d": "2026-06-12",
-      "nav": 1873581.75
+      "nav": 1856525.48
     },
     {
       "d": "2026-06-15",
-      "nav": 1910066.32
+      "nav": 1892677.91
     },
     {
       "d": "2026-06-16",
-      "nav": 1922255.51
+      "nav": 1904756.13
     },
     {
       "d": "2026-06-17",
-      "nav": 1912513.93
+      "nav": 1895103.24
     },
     {
       "d": "2026-06-18",
-      "nav": 1905615.44
+      "nav": 1888267.55
     },
     {
       "d": "2026-06-22",
-      "nav": 1917241.99
+      "nav": 1899788.26
     },
     {
       "d": "2026-06-23",
-      "nav": 1914892.21
+      "nav": 1897459.87
     },
     {
       "d": "2026-06-24",
-      "nav": 1892128.42
+      "nav": 1874903.31
     },
     {
       "d": "2026-06-25",
-      "nav": 1864919.55
+      "nav": 1847942.14
     },
     {
       "d": "2026-06-26",
-      "nav": 1816577.91
+      "nav": 1800040.58
     },
     {
       "d": "2026-06-29",
-      "nav": 1815682.41
+      "nav": 1799153.23
     },
     {
       "d": "2026-06-30",
-      "nav": 1837623.27
+      "nav": 1820894.35
     },
     {
       "d": "2026-07-01",
-      "nav": 1876298.34
+      "nav": 1859217.34
     },
     {
       "d": "2026-07-02",
-      "nav": 1862419.87
+      "nav": 1845465.22
     },
     {
       "d": "2026-07-03",
-      "nav": 1883166.95
+      "nav": 1866023.43
     },
     {
       "d": "2026-07-06",
-      "nav": 1859988.88
+      "nav": 1843056.35
     },
     {
       "d": "2026-07-07",
-      "nav": 1810680.67
+      "nav": 1794197.03
     },
     {
       "d": "2026-07-08",
-      "nav": 1782989.11
+      "nav": 1766757.55
     },
     {
       "d": "2026-07-09",
-      "nav": 1792025.0
+      "nav": 1775711.19
     },
     {
       "d": "2026-07-10",
-      "nav": 1806526.16
+      "nav": 1790080.34
     },
     {
       "d": "2026-07-13",
-      "nav": 1732725.38
+      "nav": 1716951.41
     },
     {
       "d": "2026-07-14",
-      "nav": 1759497.08
+      "nav": 1743479.39
     },
     {
       "d": "2026-07-15",
-      "nav": 1763228.88
+      "nav": 1747177.22
     },
     {
       "d": "2026-07-16",
-      "nav": 1751892.17
+      "nav": 1735943.71
     },
     {
       "d": "2026-07-17",
-      "nav": 1671546.92
+      "nav": 1656329.89
     },
     {
       "d": "2026-07-20",
-      "nav": 1630546.52
+      "nav": 1615702.74
     },
     {
       "d": "2026-07-21",
-      "nav": 1654165.41
+      "nav": 1639106.61
     },
     {
       "d": "2026-07-22",
-      "nav": 1638506.12
+      "nav": 1623589.88
     },
     {
       "d": "2026-07-23",
-      "nav": 1668351.5
+      "nav": 1653163.56
     },
     {
       "d": "2026-07-24",
-      "nav": 1624039.61
+      "nav": 1609255.06
     },
     {
       "d": "2026-07-27",
-      "nav": 1672894.61
+      "nav": 1657665.31
     },
     {
       "d": "2026-07-28",
-      "nav": 1660351.77
+      "nav": 1645236.66
     },
     {
       "d": "2026-07-29",
-      "nav": 1681469.49
+      "nav": 1666162.13
     },
     {
       "d": "2026-07-30",
-      "nav": 1650431.57
+      "nav": 1635406.76
     },
     {
       "d": "2026-07-31",
-      "nav": 1693111.6
+      "nav": 1677698.25
     },
     {
       "d": "2026-08-03",
-      "nav": 1713115.06
+      "nav": 1697519.61
     },
     {
       "d": "2026-08-04",
-      "nav": 1745055.12
+      "nav": 1729168.91
     },
     {
       "d": "2026-08-05",
-      "nav": 1776113.21
+      "nav": 1759944.26
     },
     {
       "d": "2026-08-06",
-      "nav": 1785572.87
+      "nav": 1769317.8
     },
     {
       "d": "2026-08-07",
-      "nav": 1801350.57
+      "nav": 1784951.86
     },
     {
       "d": "2026-08-10",
-      "nav": 1825762.24
+      "nav": 1809141.3
     },
     {
       "d": "2026-08-11",
-      "nav": 1817817.99
+      "nav": 1801269.37
     },
     {
       "d": "2026-08-12",
-      "nav": 1839663.74
+      "nav": 1822916.25
     },
     {
       "d": "2026-08-13",
-      "nav": 1820200.61
+      "nav": 1803630.3
     },
     {
       "d": "2026-08-14",
-      "nav": 1822406.4
+      "nav": 1805816.01
     },
     {
       "d": "2026-08-17",
-      "nav": 1854767.43
+      "nav": 1837882.44
     },
     {
       "d": "2026-08-18",
-      "nav": 1853978.88
+      "nav": 1837101.07
     },
     {
       "d": "2026-08-19",
-      "nav": 1777569.17
+      "nav": 1761386.96
     },
     {
       "d": "2026-08-20",
-      "nav": 1801348.34
+      "nav": 1784949.66
     },
     {
       "d": "2026-08-21",
-      "nav": 1799727.78
+      "nav": 1783343.85
     },
     {
       "d": "2026-08-24",
-      "nav": 1778872.33
+      "nav": 1762678.26
     },
     {
       "d": "2026-08-25",
-      "nav": 1805208.07
+      "nav": 1788774.25
     },
     {
       "d": "2026-08-26",
-      "nav": 1809901.64
+      "nav": 1793425.09
     },
     {
       "d": "2026-08-27",
-      "nav": 1831333.23
+      "nav": 1814661.58
     },
     {
       "d": "2026-08-28",
-      "nav": 1835871.22
+      "nav": 1819158.25
     },
     {
       "d": "2026-08-31",
-      "nav": 1849743.51
+      "nav": 1832904.25
     },
     {
       "d": "2026-09-01",
-      "nav": 1858691.57
+      "nav": 1841770.85
     },
     {
       "d": "2026-09-02",
-      "nav": 1846492.67
+      "nav": 1829683.01
     },
     {
       "d": "2026-09-03",
-      "nav": 1838632.35
+      "nav": 1821894.24
     },
     {
       "d": "2026-09-04",
-      "nav": 1833148.19
+      "nav": 1816460.01
     },
     {
       "d": "2026-09-07",
-      "nav": 1850095.26
+      "nav": 1833252.81
     },
     {
       "d": "2026-09-08",
-      "nav": 1862354.49
+      "nav": 1845400.43
     },
     {
       "d": "2026-09-09",
-      "nav": 1853583.95
+      "nav": 1836709.73
     },
     {
       "d": "2026-09-10",
-      "nav": 1828472.8
+      "nav": 1811827.19
     },
     {
       "d": "2026-09-11",
-      "nav": 1791956.34
+      "nav": 1775643.16
     },
     {
       "d": "2026-09-14",
-      "nav": 1801276.2
+      "nav": 1784878.17
     },
     {
       "d": "2026-09-15",
-      "nav": 1776635.9
+      "nav": 1760462.18
     },
     {
       "d": "2026-09-16",
-      "nav": 1801694.54
+      "nav": 1785292.71
     },
     {
       "d": "2026-09-17",
-      "nav": 1803807.9
+      "nav": 1787386.82
     },
     {
       "d": "2026-09-18",
-      "nav": 1831921.2
+      "nav": 1815244.19
     },
     {
       "d": "2026-09-21",
-      "nav": 1866941.54
+      "nav": 1849945.72
     },
     {
       "d": "2026-09-22",
-      "nav": 1869590.63
+      "nav": 1852570.69
     },
     {
       "d": "2026-09-23",
-      "nav": 1862390.54
+      "nav": 1845436.15
     },
     {
       "d": "2026-09-24",
-      "nav": 1838705.09
+      "nav": 1821966.32
     },
     {
       "d": "2026-09-28",
-      "nav": 1797556.51
+      "nav": 1781192.34
     },
     {
       "d": "2026-09-29",
-      "nav": 1809648.11
+      "nav": 1793173.87
     },
     {
       "d": "2026-09-30",
-      "nav": 1807304.99
+      "nav": 1790852.08
     },
     {
       "d": "2026-10-08",
-      "nav": 1788017.38
+      "nav": 1771740.06
     },
     {
       "d": "2026-10-09",
-      "nav": 1798840.56
+      "nav": 1782464.71
     },
     {
       "d": "2026-10-12",
-      "nav": 1769901.5
+      "nav": 1753789.09
     },
     {
       "d": "2026-10-13",
-      "nav": 1776255.02
+      "nav": 1760084.77
     },
     {
       "d": "2026-10-14",
-      "nav": 1745320.57
+      "nav": 1729431.94
     },
     {
       "d": "2026-10-15",
-      "nav": 1694078.3
+      "nav": 1678656.16
     },
     {
       "d": "2026-10-16",
-      "nav": 1701663.6
+      "nav": 1686172.4
     },
     {
       "d": "2026-10-19",
-      "nav": 1696785.42
+      "nav": 1681338.63
     },
     {
       "d": "2026-10-20",
-      "nav": 1717766.29
+      "nav": 1702128.5
     },
     {
       "d": "2026-10-21",
-      "nav": 1713480.06
+      "nav": 1697881.29
     },
     {
       "d": "2026-10-22",
-      "nav": 1667724.0
+      "nav": 1652541.77
     },
     {
       "d": "2026-10-23",
-      "nav": 1698949.97
+      "nav": 1683483.47
     },
     {
       "d": "2026-10-26",
-      "nav": 1688480.96
+      "nav": 1673109.77
     },
     {
       "d": "2026-10-27",
-      "nav": 1641337.98
+      "nav": 1626395.96
     },
     {
       "d": "2026-10-28",
-      "nav": 1672012.6
+      "nav": 1656791.33
     },
     {
       "d": "2026-10-29",
-      "nav": 1627403.2
+      "nav": 1612588.03
     },
     {
       "d": "2026-10-30",
-      "nav": 1578013.24
+      "nav": 1563647.7
     },
     {
       "d": "2026-11-02",
-      "nav": 1615833.34
+      "nav": 1601123.5
     },
     {
       "d": "2026-11-03",
-      "nav": 1598369.54
+      "nav": 1583818.69
     },
     {
       "d": "2026-11-04",
-      "nav": 1643527.15
+      "nav": 1628565.2
     },
     {
       "d": "2026-11-05",
-      "nav": 1681291.79
+      "nav": 1665986.04
     },
     {
       "d": "2026-11-06",
-      "nav": 1649600.8
+      "nav": 1634583.56
     },
     {
       "d": "2026-11-09",
-      "nav": 1651337.08
+      "nav": 1636304.03
     },
     {
       "d": "2026-11-10",
-      "nav": 1679931.67
+      "nav": 1664638.31
     },
     {
       "d": "2026-11-11",
-      "nav": 1699074.19
+      "nav": 1683606.57
     },
     {
       "d": "2026-11-12",
-      "nav": 1673597.6
+      "nav": 1658361.9
     },
     {
       "d": "2026-11-13",
-      "nav": 1638754.53
+      "nav": 1623836.03
     },
     {
       "d": "2026-11-16",
-      "nav": 1599993.56
+      "nav": 1585427.92
     },
     {
       "d": "2026-11-17",
-      "nav": 1575890.53
+      "nav": 1561544.31
     },
     {
       "d": "2026-11-18",
-      "nav": 1558797.19
+      "nav": 1544606.58
     },
     {
       "d": "2026-11-19",
-      "nav": 1519139.09
+      "nav": 1505309.51
     },
     {
       "d": "2026-11-20",
-      "nav": 1446944.58
+      "nav": 1433772.23
     },
     {
       "d": "2026-11-23",
-      "nav": 1488137.67
+      "nav": 1474590.32
     },
     {
       "d": "2026-11-24",
-      "nav": 1486324.11
+      "nav": 1472793.26
     },
     {
       "d": "2026-11-25",
-      "nav": 1432739.1
+      "nav": 1419696.08
     },
     {
       "d": "2026-11-26",
-      "nav": 1425063.33
+      "nav": 1412090.18
     },
     {
       "d": "2026-11-27",
-      "nav": 1529216.9
+      "nav": 1515295.58
     },
     {
       "d": "2026-11-30",
-      "nav": 1586519.92
+      "nav": 1572076.94
     },
     {
       "d": "2026-12-01",
-      "nav": 1569372.9
+      "nav": 1555086.02
     },
     {
       "d": "2026-12-02",
-      "nav": 1589782.62
+      "nav": 1575309.93
     },
     {
       "d": "2026-12-03",
-      "nav": 1600921.61
+      "nav": 1586347.53
     },
     {
       "d": "2026-12-04",
-      "nav": 1536561.74
+      "nav": 1522573.56
     },
     {
       "d": "2026-12-07",
-      "nav": 1513221.15
+      "nav": 1499445.45
     },
     {
       "d": "2026-12-08",
-      "nav": 1566323.46
+      "nav": 1552064.34
     },
     {
       "d": "2026-12-09",
-      "nav": 1548066.67
+      "nav": 1533973.75
     },
     {
       "d": "2026-12-10",
-      "nav": 1571494.6
+      "nav": 1557188.4
     },
     {
       "d": "2026-12-11",
-      "nav": 1573813.93
+      "nav": 1559486.62
     },
     {
       "d": "2026-12-14",
-      "nav": 1585630.0
+      "nav": 1571195.12
     },
     {
       "d": "2026-12-15",
-      "nav": 1580588.01
+      "nav": 1566199.03
     },
     {
       "d": "2026-12-16",
-      "nav": 1570401.39
+      "nav": 1556105.15
     },
     {
       "d": "2026-12-17",
-      "nav": 1574490.35
+      "nav": 1560156.88
     },
     {
       "d": "2026-12-18",
-      "nav": 1563774.9
+      "nav": 1549538.98
     },
     {
       "d": "2026-12-21",
-      "nav": 1596842.87
+      "nav": 1582305.91
     },
     {
       "d": "2026-12-22",
-      "nav": 1571362.35
+      "nav": 1557057.35
     },
     {
       "d": "2026-12-23",
-      "nav": 1534911.82
+      "nav": 1520938.65
     },
     {
       "d": "2026-12-24",
-      "nav": 1542657.91
+      "nav": 1528614.23
+    },
+    {
+      "d": "2026-12-25",
+      "nav": 1481702.28
     }
   ],
   "curve_note": "Lightweight static Pages backtest: weekly signal, next-open rebalance, equal-weight target pool, daily close valuation."
